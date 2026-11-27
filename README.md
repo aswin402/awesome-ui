@@ -21,7 +21,7 @@
   <p align="center">
     A curated, opinionated collection of modern React, Tailwind, shadcn/ui, AI-native UI, animation, 3D, Flutter, and design-engineering resources.
     <br />
-    <strong>286 curated resources across 11 categories</strong>
+    <strong>286 curated resources across 19 categories</strong>
     <br />
     <a href="https://github.com/aswin402/awesome-ui/blob/main/docs/ARCHITECTURE.md"><strong>Explore the docs »</strong></a>
     <br />
@@ -50,17 +50,25 @@
     <li>
       <a href="#resources">Resources</a>
       <ul>
-        <li><a href="#shadcn-react">✨ Shadcn & React UI Libraries (63)</a></li>
-        <li><a href="#ai-agent-ui">🤖 AI & Agent UI Kits (24)</a></li>
-        <li><a href="#animations-motion">🎞️ Animations & Micro-Interactions (44)</a></li>
-        <li><a href="#css-effects-loaders">🎨 CSS Effects, Loaders & Toggles (18)</a></li>
-        <li><a href="#3d-webgl-shaders">🧊 3D, WebGL & Shaders (16)</a></li>
+        <li><a href="#shadcn-ui-blocks">✨ Shadcn/UI Registries & Blocks (22)</a></li>
+        <li><a href="#react-tailwind-ui">⚛️ React, Tailwind & Component Libraries (40)</a></li>
+        <li><a href="#specialized-ui">🎛️ Charts, Audio & Gamification UI (4)</a></li>
+        <li><a href="#ai-agent-ui-kits">🤖 AI Chat & Agent UI Kits (16)</a></li>
+        <li><a href="#ai-design-prompts">🪄 AI Design Workspaces & Prompts (8)</a></li>
+        <li><a href="#animation-engines">⚡ Animation Engines & Motion Libraries (14)</a></li>
+        <li><a href="#animated-react-components">🎞️ Animated React & Micro-Interaction Kits (23)</a></li>
+        <li><a href="#cursors-scroll-css">🖱️ Cursors, Loaders, Toggles & CSS Effects (22)</a></li>
+        <li><a href="#3d-webgl-shaders">🧊 3D, WebGL & Shaders (10)</a></li>
+        <li><a href="#canvas-physics-creative">🎮 2D Canvas, Physics & Creative Coding (6)</a></li>
         <li><a href="#flutter-ui">📱 Flutter UI & Packages (13)</a></li>
-        <li><a href="#icons-svgs">💠 Icons & SVG Libraries (14)</a></li>
-        <li><a href="#colors-gradients-fonts">🌈 Colors, Gradients & Fonts (13)</a></li>
+        <li><a href="#icons-svgs">💠 Icons & SVG Libraries (15)</a></li>
+        <li><a href="#colors-gradients-typography">🌈 Colors, Gradients & Typography (12)</a></li>
         <li><a href="#design-inspiration">👀 Design Inspiration & Galleries (16)</a></li>
-        <li><a href="#design-tools-diagrams">🛠️ Design Tools, Kits & Diagrams (23)</a></li>
-        <li><a href="#ui-design-skills">🧩 UI & Design Agent Skills (42)</a></li>
+        <li><a href="#design-tools-kits">🛠️ Prototyping, UI Kits & Image Tools (19)</a></li>
+        <li><a href="#diagram-tools">📐 Diagrams & Visual Documentation (4)</a></li>
+        <li><a href="#skills-frontend-ui">🧩 Skills: Frontend, React & Design Systems (21)</a></li>
+        <li><a href="#skills-gsap-motion">🌀 Skills: GSAP, Scroll & Motion (13)</a></li>
+        <li><a href="#skills-3d-diagrams">🗺️ Skills: 3D Web & Diagrams (8)</a></li>
       </ul>
     </li>
     <li>
@@ -129,21 +137,46 @@ Inline badges communicate stack, capabilities, and scope at a glance:
 <!-- RESOURCES -->
 ## Resources
 
-<a id="shadcn-react"></a>
-### ✨ Shadcn & React UI Libraries
+<a id="shadcn-ui-blocks"></a>
+### ✨ Shadcn/UI Registries & Blocks
 
-_Component kits, blocks, and design systems for React, Next.js, Tailwind, and shadcn/ui._
+_shadcn/ui registries, drop-in blocks, dashboards, expansions, and terminal components._
 
 - [**21st.dev**](https://21st.dev/community/components) ⚛️ ✨ — Community marketplace and registry of polished React + shadcn/ui components.
+- [**Arc UI**](https://uiarc.dev/components/button) ⚛️ ✨ 🎞️ — Free animated React and shadcn/ui components.
+- [**birobirobiro/awesome-shadcn-ui**](https://github.com/birobirobiro/awesome-shadcn-ui) ⚛️ ✨ 📦 — A curated list of awesome things related to shadcn/ui.
+- [**blocks.so**](https://blocks.so/) ⚛️ ✨ — 60+ free, clean shadcn/ui application and layout blocks for React.
+- [**Efferd**](https://efferd.com/blocks) ⚛️ ✨ 🎨 — Polished marketing and SaaS shadcn/ui blocks built with Tailwind CSS.
+- [**Kibo UI**](https://www.kibo-ui.com/components/color-picker) ⚛️ ✨ — Composable, production-grade shadcn/ui components for React apps.
+- [**Kobra Systems**](https://kobra.systems/components/input-otp) ⚛️ ✨ — Specialized shadcn/ui form and input components for React.
+- [**Kokonut UI**](https://kokonutui.com/docs/ai/ai-prompt) ⚛️ ✨ 🎞️ 🤖 — Copy-paste animated React & shadcn/ui components including AI inputs.
+- [**Launch UI**](https://www.launchuicomponents.com/docs/components/badge) ⚛️ ✨ 🎨 — Landing page components and blocks built with React, shadcn/ui, and Tailwind.
+- [**MVPBlocks**](https://blocks.mvp-subha.me/docs/pages/waitlist) ⚛️ ✨ — Open-source shadcn/ui landing pages, waitlists, and SaaS UI blocks.
+- [**ReUI**](https://reui.io/components) ⚛️ ✨ 🎨 — Open-source React and Tailwind component library built for shadcn/ui.
+- [**Shadcn Studio**](https://shadcnstudio.com/blocks) ⚛️ ✨ — Free and pro shadcn/ui blocks, dashboards, and themed component variants.
+- [**Shadcn UI Blocks**](https://www.shadcnui-blocks.com/blocks) ⚛️ ✨ — Copy-paste shadcn/ui sections, tables, navbars, and marketing blocks.
+- [**shadcn-labs/termcn**](https://github.com/shadcn-labs/termcn) ⚛️ ✨ 📦 — Beautiful terminal UI components, built on Ink and OpenTUI. 100% Free, Zero config, one command setup.
+- [**shadcn.io**](https://www.shadcn.io/background/fireflies) ⚛️ ✨ 🎞️ — Community shadcn/ui animated backgrounds, effects, and component blocks.
+- [**shadcn/ui**](https://ui.shadcn.com/) ⚛️ ✨ 🎨 — Accessible, copy-paste React components built on Radix/Base UI and Tailwind.
+- [**shadcn/ui Expansions**](https://shadcnui-expansions.typeart.cc/docs/spinner) ⚛️ ✨ — Community-built extra components extending shadcn/ui (spinners, selectors, etc.).
+- [**ShadcnSpace**](https://shadcnspace.com/) ⚛️ ✨ — Free and pro shadcn/ui blocks, dashboards, and landing templates.
+- [**Spectrum UI**](https://ui.spectrumhq.in/docs/avatar-stack) ⚛️ ✨ — Open-source React and shadcn/ui components for modern web apps.
+- [**StackZero UI**](https://ui.stackzero.co/docs/blocks/product-variants) ⚛️ ✨ — E-commerce and SaaS React UI blocks designed for shadcn/ui.
+- [**Tailark**](https://tailark.com/blocks/quartz) ⚛️ ✨ 🎨 — Modern Tailwind CSS and shadcn/ui marketing and SaaS blocks.
+- [**uibrik**](https://uibrik.com/components/download-button) ⚛️ ✨ 🎞️ — Stateful shadcn/ui animated buttons and micro-interaction components.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<a id="react-tailwind-ui"></a>
+### ⚛️ React, Tailwind & Component Libraries
+
+_Full component libraries, design systems, and multi-framework UI kits for React, Tailwind, Angular, and Svelte._
+
 - [**8StarLabs UI**](https://ui.8starlabs.com/) ⚛️ — Modern React component library and design primitives.
 - [**Aceternity UI**](https://ui.aceternity.com/) ⚛️ 🎨 🎞️ — Animated React & Tailwind CSS component library built with Framer Motion.
 - [**affectUI**](https://www.affectui.com/components) ⚛️ — Modern React UI components focused on clean visual polish.
-- [**Arc UI**](https://uiarc.dev/components/button) ⚛️ ✨ 🎞️ — Free animated React and shadcn/ui components.
 - [**Astryx UI**](https://astryx.atmeta.com/components) ⚛️ — Modern React component library for dashboards and web interfaces.
-- [**audio/ui**](https://www.audio-ui.dev/docs/components) ⚛️ — Specialized React UI components for audio players, waveforms, and media.
 - [**bigbullui**](https://ui.bigbullapp.com/docs/design) ⚛️ — Design system, tokens, icons, and React UI components.
-- [**birobirobiro/awesome-shadcn-ui**](https://github.com/birobirobiro/awesome-shadcn-ui) ⚛️ ✨ 📦 — A curated list of awesome things related to shadcn/ui.
-- [**blocks.so**](https://blocks.so/) ⚛️ ✨ — 60+ free, clean shadcn/ui application and layout blocks for React.
 - [**BoardUI**](https://www.boardui.com/components) ⚛️ 🎨 — React & Tailwind dashboard components, data tables, and filters.
 - [**Build UI Recipes**](https://buildui.com/recipes) ⚛️ 🎨 🎞️ — Interactive React, Tailwind, and Framer Motion UI engineering recipes.
 - [**Componentry**](https://componentry.dev/docs) ⚛️ — Theme-first React UI component library with utility styling props.
@@ -152,58 +185,52 @@ _Component kits, blocks, and design systems for React, Next.js, Tailwind, and sh
 - [**daisyUI**](https://daisyui.com/) 🎨 — Popular semantic component plugin and theme system for Tailwind CSS.
 - [**Dissolve**](https://dissolve.rselmi.com/components/) ⚛️ 🎞️ — Cross-platform animated UI components for React and React Native.
 - [**EasyFrontend**](https://easyfrontend.com/bootstrap) ⚛️ 🎨 — Ready-to-use Bootstrap, React, and Tailwind HTML UI component blocks.
-- [**Efferd**](https://efferd.com/blocks) ⚛️ ✨ 🎨 — Polished marketing and SaaS shadcn/ui blocks built with Tailwind CSS.
 - [**Flowbite React**](https://flowbite-react.com/) ⚛️ 🎨 — Open-source React component library built on top of Tailwind CSS.
 - [**Gelatin UI**](https://gelatinui.com/components/button-group) ⚛️ 🎨 — Playful, tactile React & Tailwind UI components.
 - [**Great UI**](https://www.great-ui.com/components) ⚛️ 🎨 — Copy-paste Tailwind and React UI component library.
 - [**HeroUI**](https://heroui.com/en/docs/react/components) ⚛️ 🎨 — Accessible, fast React UI component library powered by Tailwind CSS.
-- [**Kibo UI**](https://www.kibo-ui.com/components/color-picker) ⚛️ ✨ — Composable, production-grade shadcn/ui components for React apps.
-- [**Kobra Systems**](https://kobra.systems/components/input-otp) ⚛️ ✨ — Specialized shadcn/ui form and input components for React.
-- [**Kokonut UI**](https://kokonutui.com/docs/ai/ai-prompt) ⚛️ ✨ 🎞️ 🤖 — Copy-paste animated React & shadcn/ui components including AI inputs.
 - [**Landingfolio**](https://www.landingfolio.com/components) ⚛️ 🎨 — Gallery of 4,600+ landing page inspirations and Tailwind/React UI components.
-- [**Launch UI**](https://www.launchuicomponents.com/docs/components/badge) ⚛️ ✨ 🎨 — Landing page components and blocks built with React, shadcn/ui, and Tailwind.
 - [**Magic UI**](https://magicui.design/docs/components/marquee) ⚛️ 🎨 🎞️ — Animated React components and templates built with Tailwind CSS and Motion.
 - [**Material Design 3**](https://m3.material.io/) — Google's official open-source design system, tokens, and component specs.
 - [**Material Tailwind**](https://www.material-tailwind.com/docs/react/navbar) ⚛️ 🎨 — React and HTML UI components blending Material Design with Tailwind CSS.
 - [**MDBootstrap React**](https://mdbootstrap.com/docs/react/components/buttons/) ⚛️ — Material Design for Bootstrap UI kit and component suite for React.
-- [**MVPBlocks**](https://blocks.mvp-subha.me/docs/pages/waitlist) ⚛️ ✨ — Open-source shadcn/ui landing pages, waitlists, and SaaS UI blocks.
 - [**Nyx UI**](https://nyxui.com/components/music-player) ⚛️ 🎨 🎞️ — Modern animated React & Next.js UI components built on Tailwind CSS.
 - [**Origin UI (Angular)**](https://www.originui-ng.com/) ⚛️ 🎨 — Tailwind CSS UI components ported for Angular and RadixNG.
 - [**Pin UI**](https://www.pinui.xyz/components) ⚛️ — Clean copy-paste React UI component collection.
 - [**Pioneer UI**](https://www.pioneerui.com/docs/components/glow-card) ⚛️ 🎨 🎞️ — Modern animated React UI components and glow effects for Tailwind CSS.
 - [**Preline UI**](https://preline.co/docs/components/searchbox.html) 🎨 — Open-source Tailwind CSS UI components, command palettes, and templates.
-- [**Questera AI UI SDK**](https://docs.questera.ai/) ⚛️ 🤖 — Gamification and leaderboard UI components for React and React Native.
 - [**Rare UI**](https://www.rareui.com/components) ⚛️ 🎨 🎞️ — Animated React & Tailwind UI component collection.
 - [**React Bootstrap**](https://react-bootstrap.netlify.app/docs/components/navbar/) ⚛️ — Bootstrap components rebuilt from scratch as native React components.
 - [**ReactComponents**](https://www.reactcomponents.com/) ⚛️ — Searchable registry and showcase of community React UI components.
-- [**ReUI**](https://reui.io/components) ⚛️ ✨ 🎨 — Open-source React and Tailwind component library built for shadcn/ui.
 - [**Ruixen UI**](https://ruixen.com/docs/components) ⚛️ 🎨 — Copy-paste modern React and Tailwind CSS component blocks.
-- [**Shadcn Studio**](https://shadcnstudio.com/blocks) ⚛️ ✨ — Free and pro shadcn/ui blocks, dashboards, and themed component variants.
-- [**Shadcn UI Blocks**](https://www.shadcnui-blocks.com/blocks) ⚛️ ✨ — Copy-paste shadcn/ui sections, tables, navbars, and marketing blocks.
-- [**shadcn-labs/termcn**](https://github.com/shadcn-labs/termcn) ⚛️ ✨ 📦 — Beautiful terminal UI components, built on Ink and OpenTUI. 100% Free, Zero config, one command setup.
-- [**shadcn/ui**](https://ui.shadcn.com/) ⚛️ ✨ 🎨 — Accessible, copy-paste React components built on Radix/Base UI and Tailwind.
-- [**shadcn/ui Expansions**](https://shadcnui-expansions.typeart.cc/docs/spinner) ⚛️ ✨ — Community-built extra components extending shadcn/ui (spinners, selectors, etc.).
-- [**ShadcnSpace**](https://shadcnspace.com/) ⚛️ ✨ — Free and pro shadcn/ui blocks, dashboards, and landing templates.
 - [**Skiper UI**](https://skiper-ui.com/components) ⚛️ 🎞️ — Uncommon animated React components and micro-interactions for modern sites.
 - [**SmoothUI**](https://smoothui.dev/docs/components) ⚛️ 🎨 🎞️ 🤖 — Fluid animated React & Tailwind components including AI UI elements.
 - [**Space UI**](https://www.spaceui.one/components) ⚛️ 🎨 🎞️ — Animated visual components and interactive orbs for React & Tailwind.
-- [**Spectrum UI**](https://ui.spectrumhq.in/docs/avatar-stack) ⚛️ ✨ — Open-source React and shadcn/ui components for modern web apps.
-- [**StackZero UI**](https://ui.stackzero.co/docs/blocks/product-variants) ⚛️ ✨ — E-commerce and SaaS React UI blocks designed for shadcn/ui.
-- [**Tailark**](https://tailark.com/blocks/quartz) ⚛️ ✨ 🎨 — Modern Tailwind CSS and shadcn/ui marketing and SaaS blocks.
+- [**Svelte Bits**](https://sveltebits.xyz/) 🎞️ — Animated UI components and micro-interactions built natively for Svelte.
 - [**The Component Gallery**](https://component.gallery/) — Reference index of UI components across real-world design systems.
 - [**TheMicro**](https://the-micro.vercel.app/) ⚛️ 🎨 — Minimalist micro-component showcase for React and Tailwind.
-- [**Trophy UI**](https://ui.trophy.so/docs/components/leaderboard-podium) ⚛️ — Gamification UI components (leaderboards, streaks, badges) for React.
 - [**UI-Layouts**](https://www.ui-layouts.com/components) ⚛️ 🎨 🎞️ 🧊 — Open-source animated React, Tailwind, and R3F layout components.
-- [**uibrik**](https://uibrik.com/components/download-button) ⚛️ ✨ 🎞️ — Stateful shadcn/ui animated buttons and micro-interaction components.
 - [**Vengeance UI**](https://www.vengenceui.com/components/expandable-bento-grid) ⚛️ 🎨 🎞️ — Animated React & Tailwind UI components (bento grids, books, reveals).
 - [**Watermelon UI**](https://ui.watermelon.sh/home) ⚛️ — React dashboard blocks, charts, and interactive UI components.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-<a id="ai-agent-ui"></a>
-### 🤖 AI & Agent UI Kits
+<a id="specialized-ui"></a>
+### 🎛️ Charts, Audio & Gamification UI
 
-_Generative UI frameworks, chat/reasoning primitives, and design systems built for AI agents._
+_Domain-specific React UI components for charts, audio players, and leaderboards._
+
+- [**audio/ui**](https://www.audio-ui.dev/docs/components) ⚛️ — Specialized React UI components for audio players, waveforms, and media.
+- [**Evil Charts**](https://evilcharts.com/) ⚛️ ✨ 🎞️ — Beautiful, animated React chart components built for shadcn/ui.
+- [**Questera AI UI SDK**](https://docs.questera.ai/) ⚛️ 🤖 — Gamification and leaderboard UI components for React and React Native.
+- [**Trophy UI**](https://ui.trophy.so/docs/components/leaderboard-podium) ⚛️ — Gamification UI components (leaderboards, streaks, badges) for React.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<a id="ai-agent-ui-kits"></a>
+### 🤖 AI Chat & Agent UI Kits
+
+_Generative UI frameworks, chat primitives, chain-of-thought displays, and MCP App blocks._
 
 - [**a2ui-project/a2ui**](https://github.com/a2ui-project/a2ui) ⚛️ 🤖 📱 📦 — Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.
 - [**Agentic UI (agenticui.dev)**](https://agenticui.dev/primitives/checkbox) 🤖 — Accessible UI primitives built specifically for agentic web interfaces.
@@ -214,30 +241,59 @@ _Generative UI frameworks, chat/reasoning primitives, and design systems built f
 - [**assistant-ui**](https://www.assistant-ui.com/) ⚛️ 🤖 — Leading open-source React component library for AI chat and agent UIs.
 - [**Beautiful UI**](https://www.beautifului.dev/) 🤖 — Crafted UI primitives built specifically for AI-native web interfaces.
 - [**Benday**](https://benday.kacemmathlouthi.dev/) 🎞️ 🤖 — Halftone logo animation generator for custom AI thinking indicators.
-- [**Design Prompts**](https://www.designprompts.dev/) 🤖 — AI-powered design style explorer with curated visual aesthetic prompts.
 - [**iOfficeAI/AionUi**](https://github.com/iOfficeAI/AionUi) 🤖 📦 — Open-source unified desktop GUI for running and managing local AI coding agents.
 - [**LiveKit Agents UI**](https://livekit.com/products/agents-ui) ⚛️ 🤖 — Pre-built React UI components for real-time voice and multimodal AI agents.
-- [**Lucian UX/UI Prompt**](https://lucianlabs.dev/en/uxui-prompt/) 🤖 — Structured UX/UI design prompt framework for AI coding tools.
-- [**marked.dev**](https://marked.dev/) 🤖 — Curated design taste profiles and visual references for coding agents.
 - [**mcpcn**](https://www.mcpcn.dev/docs/blocks/map/map-carousel) 🤖 — UI blocks and interactive components designed for MCP Apps.
-- [**Morphen**](https://www.morphen.ai/dashboard) 🤖 — Turn UI designs and visual references into AI-ready implementation specs.
-- [**MotionSites AI**](https://motionsites.ai/) 🎞️ 🤖 — Curated premium website design and animation prompts for AI builders.
-- [**nexu-io/open-design**](https://github.com/nexu-io/open-design) 🎞️ 🤖 📦 — The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
 - [**SakaniUI**](https://www.sakaniui.com/docs/components/chain-of-thought) ⚛️ 🤖 — React design system featuring AI reasoning and chain-of-thought components.
 - [**Scrim UI**](https://scrimui.dev/resources/assistant-ui) ⚛️ 🤖 — Curated directory of modern AI and React component libraries.
 - [**theswerd/brainless**](https://github.com/theswerd/brainless) ⚛️ ✨ 🤖 📦 — Claude Code, Codex, and Grok interfaces as shadcn components.
-- [**TypeUI**](https://www.typeui.sh/) 🎞️ 🤖 — UI component toolkit built for Codex, Claude Code, and Cursor workflows.
 - [**vercel-labs/json-render**](https://github.com/vercel-labs/json-render) 🤖 📦 — The Generative UI framework.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<a id="ai-design-prompts"></a>
+### 🪄 AI Design Workspaces & Prompts
+
+_AI-first collaborative design workspaces, spec generators, and curated UI prompt libraries._
+
+- [**Design Prompts**](https://www.designprompts.dev/) 🤖 — AI-powered design style explorer with curated visual aesthetic prompts.
+- [**Lucian UX/UI Prompt**](https://lucianlabs.dev/en/uxui-prompt/) 🤖 — Structured UX/UI design prompt framework for AI coding tools.
+- [**marked.dev**](https://marked.dev/) 🤖 — Curated design taste profiles and visual references for coding agents.
+- [**Morphen**](https://www.morphen.ai/dashboard) 🤖 — Turn UI designs and visual references into AI-ready implementation specs.
+- [**MotionSites AI**](https://motionsites.ai/) 🎞️ 🤖 — Curated premium website design and animation prompts for AI builders.
+- [**nexu-io/open-design**](https://github.com/nexu-io/open-design) 🎞️ 🤖 📦 — The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
+- [**TypeUI**](https://www.typeui.sh/) 🎞️ 🤖 — UI component toolkit built for Codex, Claude Code, and Cursor workflows.
 - [**VibePrompt**](https://vibeprompts.dev/) 🎨 🤖 — Curated UI prompt library paired with Tailwind CSS component snippets.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-<a id="animations-motion"></a>
-### 🎞️ Animations & Micro-Interactions
+<a id="animation-engines"></a>
+### ⚡ Animation Engines & Motion Libraries
 
-_Motion libraries, tactile micro-interactions, cursor effects, and kinetic UI components._
+_Core JavaScript/React animation engines, smooth scroll, Lottie, SVG drawing, and particle systems._
 
-- [**90's Cursor Effects**](https://tholman.com/cursor-effects/) 🎞️ — Playful retro JavaScript cursor trails and pointer micro-effects.
+- [**Danilaa1/slot-text**](https://github.com/Danilaa1/slot-text) ⚛️ 🎞️ 📦 — Dependency-free text roll animation for vanilla JS, React, and Vue.
+- [**darkroomengineering/lenis**](https://github.com/darkroomengineering/lenis) 🎞️ 📦 — Smooth scroll as it should be.
+- [**greensock/GSAP**](https://github.com/greensock/GSAP) 🎞️ 📦 — GSAP (GreenSock Animation Platform), a JavaScript animation library for the modern web.
+- [**juliangarnier/anime**](https://github.com/juliangarnier/anime) 🎞️ 📦 — JavaScript animation engine.
+- [**LottieFiles**](https://lottiefiles.com/) ⚛️ 🎞️ — Lightweight JSON-based vector animations for web, React, and mobile apps.
+- [**Lottieflow**](https://finsweet.com/lottieflow/category) 🎞️ — Free customizable Lottie icon animations curated by Finsweet.
+- [**lucasmarkes/hairline**](https://github.com/lucasmarkes/hairline) ⚛️ 🎞️ 📦 — Isometric line figures that answer the pointer. For React and for anything with a DOM.
+- [**mattboldt/typed.js**](https://github.com/mattboldt/typed.js) 🎞️ 📦 — A JavaScript Typing Animation Library.
+- [**maxwellito/vivus**](https://github.com/maxwellito/vivus) 🎞️ 📦 — JavaScript library to make drawing animation on SVG.
+- [**mojs/mojs**](https://github.com/mojs/mojs) 🎞️ 📦 — The motion graphics toolbelt for the web.
+- [**motiondivision/motion**](https://github.com/motiondivision/motion) ⚛️ 🎞️ 📦 — A modern animation library for React and JavaScript.
+- [**pmndrs/react-spring**](https://github.com/pmndrs/react-spring) ⚛️ 🎞️ 📦 — A spring physics based React animation library.
+- [**StewdioAI/blank-page**](https://github.com/StewdioAI/blank-page) 🎞️ 📦 — A repository for expand-motion.
+- [**tsparticles/tsparticles**](https://github.com/tsparticles/tsparticles) ⚛️ 🎞️ 📦 — tsParticles - Easily create highly customizable JavaScript particles effects, confetti explosions and fireworks animations and use them as animated backgrounds for your website. Ready to use components available for React.js, Vue.js (2.x and 3.x), Angular, Svelte, jQuery, Preact, Inferno, Solid, Riot and Web Components.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<a id="animated-react-components"></a>
+### 🎞️ Animated React & Micro-Interaction Kits
+
+_Copy-paste animated React/Tailwind components, beams, transitions, and tactile micro-interactions._
+
 - [**AIMRAN Library**](https://library.aimran.es/) ⚛️ 🎨 🎞️ — 800+ free animated UI components and micro-effects in HTML, CSS & React.
 - [**Amicro**](https://amicro.dev/) ⚛️ 🎞️ — Small, crisp React micro-interaction and motion components.
 - [**Animata**](https://animata.design/components) ⚛️ 🎨 🎞️ — Hand-crafted animated Tailwind CSS & React components and interactions.
@@ -245,59 +301,43 @@ _Motion libraries, tactile micro-interactions, cursor effects, and kinetic UI co
 - [**ApexUI**](https://apex-ui.in/components/dot-wave-background) ⚛️ 🎨 🎞️ — Animated React components and interactive backgrounds for Tailwind CSS.
 - [**Bencho**](https://bencho.dev/) ⚛️ 🎞️ — Interactive React UI components and tactile micro-interactions.
 - [**beUI**](https://beui.dev/) ⚛️ 🎞️ — Animated UI components for React, Next.js, and React Native.
-- [**CSS Button Animations (DEV)**](https://dev.to/webdeasy/top-20-css-buttons-animations-f41) 🎨 🎞️ — Collection of 75 animated pure CSS button patterns.
-- [**Cursify**](https://cursify.ui-layouts.com/components/interactive-dots) ⚛️ 🎨 🎞️ — Interactive animated cursor components for React and Tailwind CSS.
-- [**Danilaa1/slot-text**](https://github.com/Danilaa1/slot-text) ⚛️ 🎞️ 📦 — Dependency-free text roll animation for vanilla JS, React, and Vue.
-- [**darkroomengineering/lenis**](https://github.com/darkroomengineering/lenis) 🎞️ 📦 — Smooth scroll as it should be.
-- [**DhvanilPatel/swarm-cursors**](https://github.com/DhvanilPatel/swarm-cursors) 🎞️ 📦 — Open-source repository DhvanilPatel/swarm-cursors.
 - [**easeUI**](https://easeui.dev/) ⚛️ 🎞️ — Animated React components and smooth transitions for modern web apps.
-- [**Evil Charts**](https://evilcharts.com/) ⚛️ ✨ 🎞️ — Beautiful, animated React chart components built for shadcn/ui.
 - [**Fancy Components**](https://www.fancycomponents.dev/) ⚛️ 🎞️ — Creative, playful animated React components and micro-interactions.
 - [**Framer Burn Transition**](https://framer.university/resources/burn-transition-component-for-framer) 🎞️ 🧊 — Shader-based burn transition component resource for Framer.
-- [**greensock/GSAP**](https://github.com/greensock/GSAP) 🎞️ 📦 — GSAP (GreenSock Animation Platform), a JavaScript animation library for the modern web.
 - [**Hover.dev**](https://www.hover.dev/components/features) ⚛️ 🎨 🎞️ — Animated React and Tailwind CSS components built with Framer Motion.
 - [**imskyleen/animate-ui**](https://github.com/imskyleen/animate-ui) ⚛️ ✨ 🎨 🎞️ 📦 — Fully animated, open-source component distribution built with React, TypeScript, Tailwind CSS, Motion, and Shadcn CLI. Browse a list of components you can install, modify, and use in your projects.
 - [**Joly UI**](https://www.jolyui.dev/docs/components/creative/animated-beam) ⚛️ 🎨 🎞️ — Creative animated React & Tailwind components including beams and effects.
-- [**juliangarnier/anime**](https://github.com/juliangarnier/anime) 🎞️ 📦 — JavaScript animation engine.
 - [**Kryptonite UI**](https://kryptonite-ui.vercel.app/) ⚛️ 🎨 🎞️ — Animated React components for Next.js and Tailwind CSS.
 - [**Libraries.dev**](https://libraries.dev/beam) ⚛️ 🎞️ — Focused animated React micro-components (beams, thinking orbs, indicators).
-- [**LottieFiles**](https://lottiefiles.com/) ⚛️ 🎞️ — Lightweight JSON-based vector animations for web, React, and mobile apps.
-- [**Lottieflow**](https://finsweet.com/lottieflow/category) 🎞️ — Free customizable Lottie icon animations curated by Finsweet.
-- [**lucasmarkes/hairline**](https://github.com/lucasmarkes/hairline) ⚛️ 🎞️ 📦 — Isometric line figures that answer the pointer. For React and for anything with a DOM.
-- [**mattboldt/typed.js**](https://github.com/mattboldt/typed.js) 🎞️ 📦 — A JavaScript Typing Animation Library.
-- [**maxwellito/vivus**](https://github.com/maxwellito/vivus) 🎞️ 📦 — JavaScript library to make drawing animation on SVG.
-- [**mojs/mojs**](https://github.com/mojs/mojs) 🎞️ 📦 — The motion graphics toolbelt for the web.
 - [**Motion Brew**](https://motion-brew.com/) ⚛️ 🎨 🎞️ — 100 free animated React components built with Motion and Tailwind.
 - [**Motion-Primitives**](https://motion-primitives.com/) ⚛️ 🎨 🎞️ — Open-source React animated UI kit powered by Motion and Tailwind CSS.
-- [**motiondivision/motion**](https://github.com/motiondivision/motion) ⚛️ 🎞️ 📦 — A modern animation library for React and JavaScript.
 - [**OriginKit**](https://www.originkit.dev/) ⚛️ 🎨 🎞️ — Free animated component library for modern React and Tailwind websites.
 - [**Planes**](https://useplanes.com/components) ⚛️ 🎞️ — Animated React components with clean motion choreography.
-- [**pmndrs/react-spring**](https://github.com/pmndrs/react-spring) ⚛️ 🎞️ 📦 — A spring physics based React animation library.
 - [**React Bits**](https://reactbits.dev/c/micro) ⚛️ 🎞️ — Open-source library of animated React components and micro-interactions.
-- [**shadcn.io**](https://www.shadcn.io/background/fireflies) ⚛️ ✨ 🎞️ — Community shadcn/ui animated backgrounds, effects, and component blocks.
 - [**Skecher UI**](https://skecher-ui.com/docs) ⚛️ 🎞️ — React motion components and interactive UI primitives.
-- [**StewdioAI/blank-page**](https://github.com/StewdioAI/blank-page) 🎞️ 📦 — A repository for expand-motion.
-- [**Svelte Bits**](https://sveltebits.xyz/) 🎞️ — Animated UI components and micro-interactions built natively for Svelte.
 - [**Transitions.dev**](https://transitions.dev/) 🎞️ 🤖 — UI transitions and motion primitives built for AI agents and web apps.
-- [**tsparticles/tsparticles**](https://github.com/tsparticles/tsparticles) ⚛️ 🎞️ 📦 — tsParticles - Easily create highly customizable JavaScript particles effects, confetti explosions and fireworks animations and use them as animated backgrounds for your website. Ready to use components available for React.js, Vue.js (2.x and 3.x), Angular, Svelte, jQuery, Preact, Inferno, Solid, Riot and Web Components.
 - [**Tweenly**](https://trytweenly.vercel.app/docs/components/shimmer-text) ⚛️ 🎞️ — Lightweight animated text and UI components for React.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-<a id="css-effects-loaders"></a>
-### 🎨 CSS Effects, Loaders & Toggles
+<a id="cursors-scroll-css"></a>
+### 🖱️ Cursors, Loaders, Toggles & CSS Effects
 
-_Pure CSS/Tailwind snippets, loaders, buttons, toggles, and animated backgrounds._
+_Pure CSS/JS cursor trails, button animations, loaders, theme toggles, and animated backgrounds._
 
+- [**90's Cursor Effects**](https://tholman.com/cursor-effects/) 🎞️ — Playful retro JavaScript cursor trails and pointer micro-effects.
 - [**Animated Gradient Background Generator**](https://animated-gradient-background-generator.netlify.app/) 🎨 🎞️ — Visual tool to generate smooth animated CSS gradient backgrounds.
 - [**argyleink/prop-for-that**](https://github.com/argyleink/prop-for-that) 🎨 🎞️ 📦 — what JS knows, now CSS knows.
+- [**CSS Button Animations (DEV)**](https://dev.to/webdeasy/top-20-css-buttons-animations-f41) 🎨 🎞️ — Collection of 75 animated pure CSS button patterns.
 - [**CSS Cursors (Colorion)**](https://csscursors.colorion.co/) 🎨 🎞️ — 39 copy-paste custom CSS cursor effects.
 - [**CSS Loaders**](https://css-loaders.com/classic/) 🎨 🎞️ — Hundreds of pure-CSS single-element loading spinners and indicators.
 - [**CSS Loaders (Colorion)**](https://cssloaders.colorion.co/) 🎨 🎞️ — 99 pure-CSS copy-paste loading indicators.
 - [**CSS Scan Buttons**](https://getcssscan.com/css-buttons-examples) 🎨 🎞️ — 92 copy-paste CSS button designs curated from top web apps.
 - [**CSS Text Animations (Prismic)**](https://prismic.io/blog/css-text-animations) 🎨 🎞️ — Curated showcase of 40 creative CSS text animation patterns.
 - [**CSS Toggles (Colorion)**](https://toggles.colorion.co/) 🎨 🎞️ — Pure-CSS switch and checkbox toggle snippets.
+- [**Cursify**](https://cursify.ui-layouts.com/components/interactive-dots) ⚛️ 🎨 🎞️ — Interactive animated cursor components for React and Tailwind CSS.
 - [**DevSnap**](https://devsnap.me/) 🎨 🎞️ 🧊 — Curated collection of free CSS, JavaScript, and Three.js effects with demos.
+- [**DhvanilPatel/swarm-cursors**](https://github.com/DhvanilPatel/swarm-cursors) 🎞️ 📦 — Open-source repository DhvanilPatel/swarm-cursors.
 - [**FreeFrontend**](https://freefrontend.com/) 🎨 🎞️ 🧊 — Massive curated archive of CSS, JavaScript, GSAP, and Three.js UI examples.
 - [**Gradient Buttons (Colorion)**](https://gradientbuttons.colorion.co/) 🎨 🎞️ — Copy-paste gallery of vibrant CSS gradient button styles.
 - [**Kinetics (Colorion)**](https://kinetics.colorion.co/) 🎞️ — Spring-physics motion presets and animations for web interfaces.
@@ -313,20 +353,14 @@ _Pure CSS/Tailwind snippets, loaders, buttons, toggles, and animated backgrounds
 <a id="3d-webgl-shaders"></a>
 ### 🧊 3D, WebGL & Shaders
 
-_Three.js, R3F, shaders, WebGL VFX, physics engines, and interactive 3D tools._
+_Three.js, R3F postprocessing, WebGL VFX, shaders, Spline, and AI-to-3D tools._
 
 - [**Alchemist0823/three.quarks**](https://github.com/Alchemist0823/three.quarks) 🧊 📦 — Three.quarks is a general purpose particle system / VFX engine for three.js.
-- [**dimforge/rapier**](https://github.com/dimforge/rapier) 🧊 📦 — 2D and 3D physics engines focused on performance.
 - [**fand/vfx-js**](https://github.com/fand/vfx-js) 🧊 📦 — WebGL effects made easy.
 - [**hoainho/img2threejs**](https://github.com/hoainho/img2threejs) 🎞️ 🧊 📦 — Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.
-- [**liabru/matter-js**](https://github.com/liabru/matter-js) 🧊 📦 — a 2D rigid body physics engine for the web ▲● ■.
 - [**MetalForge**](https://metalforge.xyz/) ⚛️ 🧊 — Interactive shaders built for SwiftUI, React Native, and Web.
 - [**mrdoob/three.js**](https://github.com/mrdoob/three.js) 🧊 📦 — JavaScript 3D Library.
-- [**paperjs/paper.js**](https://github.com/paperjs/paper.js) 🧊 📦 — The Swiss Army Knife of Vector Graphics Scripting – Scriptographer ported to JavaScript and the browser, using HTML5 Canvas. Created by @lehni & @puckey.
-- [**patch-gg/pixelfx**](https://github.com/patch-gg/pixelfx) 🧊 📦 — 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.
-- [**pixijs/pixijs**](https://github.com/pixijs/pixijs) 🧊 📦 — The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.
 - [**pmndrs/react-postprocessing**](https://github.com/pmndrs/react-postprocessing) ⚛️ 🧊 📦 — Postprocessing for react-three-fiber.
-- [**processing/p5.js**](https://github.com/processing/p5.js) 🧊 📦 — p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0? http://beta.p5js.org.
 - [**Sandflow-ai/sand3d**](https://github.com/Sandflow-ai/sand3d) 🤖 🧊 📦 — 3D modeling in Python, built for LLMs.
 - [**Spline**](https://spline.design/) 🧊 — Browser-based 3D design and interactive WebGL scene tool for the web.
 - [**ThreeUI**](https://threeui.com/browse) 🧊 — Curated Three.js components and interactive WebGL shaders.
@@ -334,10 +368,24 @@ _Three.js, R3F, shaders, WebGL VFX, physics engines, and interactive 3D tools._
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
+<a id="canvas-physics-creative"></a>
+### 🎮 2D Canvas, Physics & Creative Coding
+
+_2D WebGL renderers, creative coding canvases, vector scripting, pixel VFX, and physics engines._
+
+- [**dimforge/rapier**](https://github.com/dimforge/rapier) 🧊 📦 — 2D and 3D physics engines focused on performance.
+- [**liabru/matter-js**](https://github.com/liabru/matter-js) 🧊 📦 — a 2D rigid body physics engine for the web ▲● ■.
+- [**paperjs/paper.js**](https://github.com/paperjs/paper.js) 🧊 📦 — The Swiss Army Knife of Vector Graphics Scripting – Scriptographer ported to JavaScript and the browser, using HTML5 Canvas. Created by @lehni & @puckey.
+- [**patch-gg/pixelfx**](https://github.com/patch-gg/pixelfx) 🧊 📦 — 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.
+- [**pixijs/pixijs**](https://github.com/pixijs/pixijs) 🧊 📦 — The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.
+- [**processing/p5.js**](https://github.com/processing/p5.js) 🧊 📦 — p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0? http://beta.p5js.org.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
 <a id="flutter-ui"></a>
 ### 📱 Flutter UI & Packages
 
-_Flutter widget libraries, design systems, and developer packages._
+_Flutter widget libraries, shadcn/Material/Cupertino kits, styling utilities, and pub.dev packages._
 
 - [**cupertino_native**](https://pub.dev/packages/cupertino_native) 📱 📦 — Flutter/Dart package `cupertino_native` on pub.dev.
 - [**fastforge**](https://pub.dev/packages/fastforge) 📱 📦 — Flutter/Dart package `fastforge` on pub.dev.
@@ -358,11 +406,12 @@ _Flutter widget libraries, design systems, and developer packages._
 <a id="icons-svgs"></a>
 ### 💠 Icons & SVG Libraries
 
-_Static and animated vector icons, brand logos, and icon generators._
+_Static, hover-animated, and morphing vector icon libraries, brand SVG logos, and icon generators._
 
 - [**Boxicons**](https://v2.boxicons.com/) — High-quality web-friendly vector icons built for developers and designers.
 - [**CityPulso/PulsoIcon**](https://github.com/CityPulso/PulsoIcon) ⚛️ 🎞️ 📦 — Animated React icons — every Lucide icon plus extra icons and brand logos, each with its own hand-written motion. Drop-in replacement for lucide-react, built on Motion.
 - [**Flaticon**](https://www.flaticon.com/) 🎨 — Large searchable database of vector icons and stickers in PNG, SVG, EPS, and CSS.
+- [**Font Awesome (cdnjs)**](https://cdnjs.com/libraries/font-awesome) 🎨 — Classic icon library and CSS toolkit served over cdnjs.
 - [**Hugeicons**](https://hugeicons.com/icons/stroke-rounded) — Large library of stroke-rounded and duotone icons for UI and web apps.
 - [**Hugeicons Animated**](https://hugeicons-animated.com/) ⚛️ 🎞️ — Free animated React icons built on the Hugeicons collection.
 - [**IconKitchen**](https://icon.kitchen/) — Web-based app icon generator for Android, iOS, macOS, and web.
@@ -377,17 +426,16 @@ _Static and animated vector icons, brand logos, and icon generators._
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-<a id="colors-gradients-fonts"></a>
-### 🌈 Colors, Gradients & Fonts
+<a id="colors-gradients-typography"></a>
+### 🌈 Colors, Gradients & Typography
 
-_Color systems, mesh gradients, background patterns, and curated font pairings._
+_Color palette generators, mesh gradients, background patterns, and curated font pairings._
 
 - [**Color Hunt**](https://colorhunt.co/) — Curated open collection of trendy color palettes for designers and developers.
 - [**ColorThemeStudio**](https://colorthemestudio.vercel.app/) — Interactive color theme generator and previewer for web interfaces.
 - [**Coolors**](https://coolors.co/) — Fast color palette, gradient, and contrast generator for UI design.
 - [**FeralUI Gradients**](https://feralui.dev/gradients) 🎨 🎞️ — Free mesh, grainy, and animated CSS gradient generator.
 - [**fffuel cccolor**](https://www.fffuel.co/cccolor/) 🎨 — Interactive HEX, RGB, and HSL color picker and palette utility for CSS.
-- [**Font Awesome (cdnjs)**](https://cdnjs.com/libraries/font-awesome) 🎨 — Classic icon library and CSS toolkit served over cdnjs.
 - [**Fontshare**](https://fontshare.com/) — Free high-quality display and UI font service by Indian Type Foundry.
 - [**Fonttrio**](https://www.fonttrio.xyz/) — Curated font pairings and typography combinations for web design.
 - [**HTML Color Codes (Shades)**](https://htmlcolorcodes.com/colors/shades-of-blue/) — Reference charts and hex codes for web color shades.
@@ -401,7 +449,7 @@ _Color systems, mesh gradients, background patterns, and curated font pairings._
 <a id="design-inspiration"></a>
 ### 👀 Design Inspiration & Galleries
 
-_Curated showcases of standout web design, SaaS landing pages, and UI patterns._
+_Curated showcases of standout web craft, SaaS landing pages, navbars, and UX flows._
 
 - [**A1 Gallery**](https://www.a1.gallery/) — Curated website design inspiration gallery highlighting top craft.
 - [**Awwwards**](https://www.awwwards.com/) — Showcase of award-winning websites, creative coding, and web design trends.
@@ -422,16 +470,15 @@ _Curated showcases of standout web design, SaaS landing pages, and UI patterns._
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-<a id="design-tools-diagrams"></a>
-### 🛠️ Design Tools, Kits & Diagrams
+<a id="design-tools-kits"></a>
+### 🛠️ Prototyping, UI Kits & Image Tools
 
-_Prototyping tools, UI kits, mockups, diagram editors, and image utilities._
+_Open-source design tools, mockups, UI kits, illustrations, background removers, and checklists._
 
 - [**Adobe Express Background Remover**](https://www.adobe.com/express/feature/image/remove-background) — Free browser tool to remove image backgrounds cleanly.
 - [**ASCII Studio**](https://tool.asciistudio.space/studio) 🎞️ — Interactive web studio for generating ASCII art and animated text graphics.
 - [**Canva**](https://www.canva.com/) — Browser-based graphic design tool for decks, social media, and quick mockups.
 - [**CleanMock**](https://cleanmock.com/) — Create clean browser and device mockups from screenshots in seconds.
-- [**DayuanJiang/next-ai-draw-io**](https://github.com/DayuanJiang/next-ai-draw-io) ⚛️ 🤖 📦 — A next.js web application that integrates AI capabilities with draw.io diagrams. This app allows you to create, modify, and enhance diagrams through natural language commands and AI-assisted visualization.
 - [**Envato Elements**](https://elements.envato.com/) 🎞️ — Creative asset library for templates, motion graphics, icons, and fonts.
 - [**Ezgif**](https://ezgif.com/) 🎞️ — Fast online animated GIF, WebP, and video-to-GIF editor.
 - [**FlipaClip**](https://flipaclip.com/) 🎞️ — 2D frame-by-frame animation studio for storyboards and motion sketches.
@@ -439,10 +486,7 @@ _Prototyping tools, UI kits, mockups, diagram editors, and image utilities._
 - [**Get Waves**](https://getwaves.io/) — Simple SVG wave generator for modern section dividers and hero backgrounds.
 - [**iLoveIMG Background Remover**](https://www.iloveimg.com/remove-background) — Quick online image background removal utility.
 - [**Inspeck**](https://www.inspeck.in/) — Web page measurement, spacing, and visual inspection utility.
-- [**kevintngo/statechart-art**](https://github.com/kevintngo/statechart-art) 📦 — Four statecharts about running a boba shop, drawn by hand in code.
 - [**Kitbitz**](https://kitbitz.art/) — 2,000+ free hand-drawn vector illustrations for websites and apps.
-- [**Mermaid Live Editor**](https://mermaid.live/) — Real-time online editor for flowcharts, sequence diagrams, and ERDs.
-- [**Napkin AI**](https://www.napkin.ai/) 🤖 — Generate editable diagrams, charts, and explanatory visuals from text.
 - [**Penpot**](https://penpot.app/) — Open-source collaborative vector design and prototyping platform (Figma alternative).
 - [**Photopea**](https://www.photopea.com/) — Full-featured browser photo and PSD/Sketch/XD editor.
 - [**Sketch App Sources**](https://www.sketchappsources.com/all-free-sources.html) — Free Sketch UI kits, icons, wireframes, and interface templates.
@@ -453,25 +497,52 @@ _Prototyping tools, UI kits, mockups, diagram editors, and image utilities._
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-<a id="ui-design-skills"></a>
-### 🧩 UI & Design Agent Skills
+<a id="diagram-tools"></a>
+### 📐 Diagrams & Visual Documentation
 
-_Installable agent skills and design guides that elevate AI-generated UI quality._
+_Code-driven flowchart, statechart, draw.io, and AI diagramming tools._
 
-- [**3D Web Experience (Antigravity)**](https://lobehub.com/skills/sickn33-antigravity-awesome-skills-3d-web-experience) 🧊 🧩 — Antigravity agent skill covering 3D web scenes, shaders, and interactive WebGL UX.
-- [**3D Web Experience (davila7)**](https://lobehub.com/skills/davila7-claude-code-templates-3d-web-experience) 🧊 🧩 — Agent skill for crafting interactive 3D web experiences with Three.js and WebGL.
-- [**Agents365-ai/drawio-skill**](https://github.com/Agents365-ai/drawio-skill) 🤖 🧩 📦 — Generate draw.io diagrams from natural language — 6 presets, vision self-check + up to 5-round refinement, codebase-to-diagram, 10,000+ official shapes & 321 AI/LLM brand logos. Exports PNG/SVG/PDF/JPG.
+- [**DayuanJiang/next-ai-draw-io**](https://github.com/DayuanJiang/next-ai-draw-io) ⚛️ 🤖 📦 — A next.js web application that integrates AI capabilities with draw.io diagrams. This app allows you to create, modify, and enhance diagrams through natural language commands and AI-assisted visualization.
+- [**kevintngo/statechart-art**](https://github.com/kevintngo/statechart-art) 📦 — Four statecharts about running a boba shop, drawn by hand in code.
+- [**Mermaid Live Editor**](https://mermaid.live/) — Real-time online editor for flowcharts, sequence diagrams, and ERDs.
+- [**Napkin AI**](https://www.napkin.ai/) 🤖 — Generate editable diagrams, charts, and explanatory visuals from text.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<a id="skills-frontend-ui"></a>
+### 🧩 Skills: Frontend, React & Design Systems
+
+_Agent skills for frontend craft, design systems, Tailwind, React/Next.js, and HTML artifacts._
+
 - [**AI Elements UI Skill**](https://mcpmarket.com/tools/skills/ai-elements-ui-components-1) 🤖 🧩 — Claude Code skill for building interfaces with AI Elements components.
-- [**Anatomy Reveal (TypingMind)**](https://www.typingmind.com/skills/annnguyentt-anatomy-reveal) 🤖 🧩 — Cross-LLM skill for interactive visual anatomy reveal diagrams.
-- [**Anatomy Skill**](https://skills.wheresryan.sh/anatomy) 🧩 — Claude Code skill for generating interactive UI/system anatomy breakdowns.
 - [**anthropics/skills (frontend-design)**](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) 🤖 🧩 📦 — Anthropic's official skill for building distinctive, production-grade web interfaces without generic AI aesthetics.
 - [**ask-sonner (emilkowalski/skills)**](https://www.skills.sh/emilkowalski/skills/ask-sonner) 🤖 🧩 — Installable agent skill `ask-sonner` from `emilkowalski/skills` on skills.sh.
-- [**cathrynlavery/diagram-design**](https://github.com/cathrynlavery/diagram-design) 🎞️ 🧩 📦 — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
 - [**Design System (Everything Claude Code)**](https://lobehub.com/skills/affaan-m-everything-claude-code-design-system) 🎨 🧩 — Agent skill for defining consistent design tokens, components, and spacing scales.
 - [**Frontend Design (Everything Claude Code)**](https://lobehub.com/skills/affaan-m-everything-claude-code-frontend-design) 🤖 🧩 — Comprehensive frontend UI design skill for Claude Code and coding agents.
 - [**Frontend Design Direction (ECC)**](https://lobehub.com/skills/affaan-m-ecc-frontend-design-direction) 🤖 🧩 — Agent skill guiding cohesive visual direction, typography, and layout hierarchy.
 - [**Frontend Responsive Design Skill**](https://mcpmarket.com/tools/skills/frontend-responsive-design) 🧩 — Claude Code skill enforcing responsive layout and breakpoint practices.
 - [**Frontend Slides (ECC)**](https://lobehub.com/skills/affaan-m-ecc-frontend-slides) 🎞️ 🧩 — Agent skill for building interactive, animation-rich HTML slide decks.
+- [**ImageGen Frontend Web (Taste Skill)**](https://lobehub.com/skills/leonxlnx-taste-skill-imagegen-frontend-web) 🤖 🧩 — Art-directed frontend image generation and visual integration skill for coding agents.
+- [**leonxlnx/taste-skill**](https://github.com/leonxlnx/taste-skill) 🤖 🧩 📦 — Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages.
+- [**Next.js Turbopack (Everything Claude Code)**](https://lobehub.com/skills/affaan-m-everything-claude-code-nextjs-turbopack) ⚛️ 🧩 — Agent skill for Next.js App Router and Turbopack build and dev optimization.
+- [**nextlevelbuilder/ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) 🤖 🧩 📦 — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+- [**nexu-io/html-anything**](https://github.com/nexu-io/html-anything) 🎞️ 🤖 🧩 📦 — The agentic HTML editor — your local AI agent writes the HTML, you ship it. 🚀 75 Skills × 9 Surfaces (magazine · deck · poster · XHS / tweet · prototype · data report · Hyperframes) 🛡️ Sandboxed preview · 📤 1-click to WeChat / X / Zhihu / HTML / PNG 🔑 Zero API key — Claude Code / Cursor / Codex / Gemini / Copilot / OpenCode / Qwen / Aider.
+- [**pbakaus/impeccable**](https://github.com/pbakaus/impeccable) 🤖 🧩 📦 — The design language that makes your AI harness better at design.
+- [**pick-ui-library (emilkowalski/skills)**](https://www.skills.sh/emilkowalski/skills/pick-ui-library) 🤖 🧩 — Installable agent skill `pick-ui-library` from `emilkowalski/skills` on skills.sh.
+- [**plannotator/effective-html**](https://github.com/plannotator/effective-html) 🤖 🧩 📦 — Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams.
+- [**React State Management (wshobson)**](https://lobehub.com/skills/wshobson-agents-react-state-management) ⚛️ 🧩 — Agent skill covering idiomatic React state patterns, stores, and server-state architecture.
+- [**Responsive Design (wshobson)**](https://lobehub.com/skills/wshobson-agents-responsive-design) 🎨 🧩 — Agent skill for mobile-first responsive layouts, fluid typography, and container queries.
+- [**Tailwind Patterns (Resume Matcher)**](https://lobehub.com/skills/srbhr-resume-matcher-tailwind-patterns) 🎨 🧩 — Agent skill documenting clean, reusable Tailwind CSS layout and styling patterns.
+- [**UI Skills**](https://www.ui-skills.com/) 🧩 — Opinionated design-engineering skills that improve AI-generated interfaces.
+- [**voltagent/awesome-design-md**](https://github.com/voltagent/awesome-design-md) 🤖 🧩 📦 — A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<a id="skills-gsap-motion"></a>
+### 🌀 Skills: GSAP, Scroll & Motion
+
+_Installable agent skills for GSAP, ScrollTrigger, Motion, smooth scroll, and interactive SVGs._
+
 - [**GSAP Core (LobeHub)**](https://lobehub.com/skills/greensock-gsap-skills-gsap-core) 🎞️ 🧩 — Official GSAP agent skill for tweens, eases, and core animation fundamentals.
 - [**GSAP Framework (LobeHub)**](https://lobehub.com/skills/greensock-gsap-skills-gsap-framework) 🎞️ 🧩 — Official GSAP agent skill for integrating GSAP cleanly across frontend frameworks.
 - [**GSAP Performance (LobeHub)**](https://lobehub.com/skills/greensock-gsap-skills-gsap-performance) 🎞️ 🧩 — Official GSAP agent skill for 60fps GPU-accelerated animations and avoiding layout thrash.
@@ -481,25 +552,26 @@ _Installable agent skills and design guides that elevate AI-generated UI quality
 - [**GSAP Timeline (LobeHub)**](https://lobehub.com/skills/greensock-gsap-skills-gsap-timeline) 🎞️ 🧩 — Official GSAP agent skill for sequencing and orchestrating complex timelines.
 - [**GSAP Utils (LobeHub)**](https://lobehub.com/skills/greensock-gsap-skills-gsap-utils) 🎞️ 🧩 — Official GSAP agent skill for utility helpers (clamp, mapRange, selector, wrap).
 - [**Hairline Skills**](https://hairline.lucasmarkes.com/skills) ⚛️ 🤖 🧩 — Agent skills for generating interactive isometric pointer-reactive SVG figures.
-- [**ImageGen Frontend Web (Taste Skill)**](https://lobehub.com/skills/leonxlnx-taste-skill-imagegen-frontend-web) 🤖 🧩 — Art-directed frontend image generation and visual integration skill for coding agents.
 - [**kubai087/kubai-icons**](https://github.com/kubai087/kubai-icons) 🎞️ 🧩 📦 — A Claude skill that draws dynamic icons in one consistent style, with hover motion or as static SVG.
-- [**leonxlnx/taste-skill**](https://github.com/leonxlnx/taste-skill) 🤖 🧩 📦 — Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages.
 - [**motiondivision/ai-kit**](https://github.com/motiondivision/ai-kit) 🎞️ 🧩 📦 — A Cursor plugin for Motion.
-- [**Next.js Turbopack (Everything Claude Code)**](https://lobehub.com/skills/affaan-m-everything-claude-code-nextjs-turbopack) ⚛️ 🧩 — Agent skill for Next.js App Router and Turbopack build and dev optimization.
-- [**nextlevelbuilder/ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) 🤖 🧩 📦 — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-- [**nexu-io/html-anything**](https://github.com/nexu-io/html-anything) 🎞️ 🤖 🧩 📦 — The agentic HTML editor — your local AI agent writes the HTML, you ship it. 🚀 75 Skills × 9 Surfaces (magazine · deck · poster · XHS / tweet · prototype · data report · Hyperframes) 🛡️ Sandboxed preview · 📤 1-click to WeChat / X / Zhihu / HTML / PNG 🔑 Zero API key — Claude Code / Cursor / Codex / Gemini / Copilot / OpenCode / Qwen / Aider.
-- [**pbakaus/impeccable**](https://github.com/pbakaus/impeccable) 🤖 🧩 📦 — The design language that makes your AI harness better at design.
-- [**pick-ui-library (emilkowalski/skills)**](https://www.skills.sh/emilkowalski/skills/pick-ui-library) 🤖 🧩 — Installable agent skill `pick-ui-library` from `emilkowalski/skills` on skills.sh.
-- [**plannotator/effective-html**](https://github.com/plannotator/effective-html) 🤖 🧩 📦 — Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams.
-- [**React State Management (wshobson)**](https://lobehub.com/skills/wshobson-agents-react-state-management) ⚛️ 🧩 — Agent skill covering idiomatic React state patterns, stores, and server-state architecture.
-- [**Responsive Design (wshobson)**](https://lobehub.com/skills/wshobson-agents-responsive-design) 🎨 🧩 — Agent skill for mobile-first responsive layouts, fluid typography, and container queries.
 - [**Scroll Experience (Antigravity)**](https://lobehub.com/skills/sickn33-antigravity-awesome-skills-scroll-experience) 🎞️ 🧩 — Antigravity skill for high-craft scroll-triggered web interactions and motion.
 - [**Scroll Experience (davila7)**](https://lobehub.com/skills/davila7-claude-code-templates-scroll-experience) 🎞️ 🧩 — Agent skill for smooth scroll choreography, parallax, and scroll-driven animations.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<a id="skills-3d-diagrams"></a>
+### 🗺️ Skills: 3D Web & Diagrams
+
+_Agent skills for 3D WebGL/Spline experiences, draw.io diagrams, architecture visuals, and anatomy reveals._
+
+- [**3D Web Experience (Antigravity)**](https://lobehub.com/skills/sickn33-antigravity-awesome-skills-3d-web-experience) 🧊 🧩 — Antigravity agent skill covering 3D web scenes, shaders, and interactive WebGL UX.
+- [**3D Web Experience (davila7)**](https://lobehub.com/skills/davila7-claude-code-templates-3d-web-experience) 🧊 🧩 — Agent skill for crafting interactive 3D web experiences with Three.js and WebGL.
+- [**Agents365-ai/drawio-skill**](https://github.com/Agents365-ai/drawio-skill) 🤖 🧩 📦 — Generate draw.io diagrams from natural language — 6 presets, vision self-check + up to 5-round refinement, codebase-to-diagram, 10,000+ official shapes & 321 AI/LLM brand logos. Exports PNG/SVG/PDF/JPG.
+- [**Anatomy Reveal (TypingMind)**](https://www.typingmind.com/skills/annnguyentt-anatomy-reveal) 🤖 🧩 — Cross-LLM skill for interactive visual anatomy reveal diagrams.
+- [**Anatomy Skill**](https://skills.wheresryan.sh/anatomy) 🧩 — Claude Code skill for generating interactive UI/system anatomy breakdowns.
+- [**cathrynlavery/diagram-design**](https://github.com/cathrynlavery/diagram-design) 🎞️ 🧩 📦 — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
 - [**Spline 3D Integration (LobeHub)**](https://lobehub.com/skills/techwavedev-agi-agent-kit-spline-3d-integration) 🤖 🧊 🧩 — Agent skill for integrating interactive Spline 3D scenes into web apps.
-- [**Tailwind Patterns (Resume Matcher)**](https://lobehub.com/skills/srbhr-resume-matcher-tailwind-patterns) 🎨 🧩 — Agent skill documenting clean, reusable Tailwind CSS layout and styling patterns.
 - [**tt-a1i/archify**](https://github.com/tt-a1i/archify) 🤖 🧩 📦 — Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more.
-- [**UI Skills**](https://www.ui-skills.com/) 🧩 — Opinionated design-engineering skills that improve AI-generated interfaces.
-- [**voltagent/awesome-design-md**](https://github.com/voltagent/awesome-design-md) 🤖 🧩 📦 — A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -543,8 +615,8 @@ This validates every URL, category, and tag, sorts entries alphabetically, and u
 ### Querying `data/resources.json`
 
 ```sh
-# Filter entries in the 'shadcn-react' category with jq
-jq '.items[] | select(.category == "shadcn-react") | {name, url}' data/resources.json
+# Filter entries in the 'shadcn-ui-blocks' category with jq
+jq '.items[] | select(.category == "shadcn-ui-blocks") | {name, url}' data/resources.json
 
 # Find all entries tagged 'react'
 jq '.items[] | select(.tags | index("react")) | .name' data/resources.json

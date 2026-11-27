@@ -33,7 +33,7 @@ This document specifies the structure and validation rules enforced on [`data/re
   "name": "21st.dev",
   "url": "https://21st.dev/community/components",
   "description": "Community marketplace and registry of polished React + shadcn/ui components.",
-  "category": "shadcn-react",
+  "category": "shadcn-ui-blocks",
   "tags": [
     "react",
     "shadcn"
@@ -45,17 +45,25 @@ This document specifies the structure and validation rules enforced on [`data/re
 
 | Category ID | Emoji | Title | Current Count |
 | :--- | :---: | :--- | ---: |
-| `shadcn-react` | ✨ | Shadcn & React UI Libraries | 63 |
-| `ai-agent-ui` | 🤖 | AI & Agent UI Kits | 24 |
-| `animations-motion` | 🎞️ | Animations & Micro-Interactions | 44 |
-| `css-effects-loaders` | 🎨 | CSS Effects, Loaders & Toggles | 18 |
-| `3d-webgl-shaders` | 🧊 | 3D, WebGL & Shaders | 16 |
+| `shadcn-ui-blocks` | ✨ | Shadcn/UI Registries & Blocks | 22 |
+| `react-tailwind-ui` | ⚛️ | React, Tailwind & Component Libraries | 40 |
+| `specialized-ui` | 🎛️ | Charts, Audio & Gamification UI | 4 |
+| `ai-agent-ui-kits` | 🤖 | AI Chat & Agent UI Kits | 16 |
+| `ai-design-prompts` | 🪄 | AI Design Workspaces & Prompts | 8 |
+| `animation-engines` | ⚡ | Animation Engines & Motion Libraries | 14 |
+| `animated-react-components` | 🎞️ | Animated React & Micro-Interaction Kits | 23 |
+| `cursors-scroll-css` | 🖱️ | Cursors, Loaders, Toggles & CSS Effects | 22 |
+| `3d-webgl-shaders` | 🧊 | 3D, WebGL & Shaders | 10 |
+| `canvas-physics-creative` | 🎮 | 2D Canvas, Physics & Creative Coding | 6 |
 | `flutter-ui` | 📱 | Flutter UI & Packages | 13 |
-| `icons-svgs` | 💠 | Icons & SVG Libraries | 14 |
-| `colors-gradients-fonts` | 🌈 | Colors, Gradients & Fonts | 13 |
+| `icons-svgs` | 💠 | Icons & SVG Libraries | 15 |
+| `colors-gradients-typography` | 🌈 | Colors, Gradients & Typography | 12 |
 | `design-inspiration` | 👀 | Design Inspiration & Galleries | 16 |
-| `design-tools-diagrams` | 🛠️ | Design Tools, Kits & Diagrams | 23 |
-| `ui-design-skills` | 🧩 | UI & Design Agent Skills | 42 |
+| `design-tools-kits` | 🛠️ | Prototyping, UI Kits & Image Tools | 19 |
+| `diagram-tools` | 📐 | Diagrams & Visual Documentation | 4 |
+| `skills-frontend-ui` | 🧩 | Skills: Frontend, React & Design Systems | 21 |
+| `skills-gsap-motion` | 🌀 | Skills: GSAP, Scroll & Motion | 13 |
+| `skills-3d-diagrams` | 🗺️ | Skills: 3D Web & Diagrams | 8 |
 
 ## Allowed Tags (`legend`)
 

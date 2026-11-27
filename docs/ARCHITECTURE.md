@@ -1,6 +1,6 @@
 # Awesome UI — Architecture & Operations
 
-This guide explains how **Awesome UI** (`286` curated resources across `11` categories) is structured, generated, validated in CI, and consumed programmatically.
+This guide explains how **Awesome UI** (`286` curated resources across `19` categories) is structured, generated, validated in CI, and consumed programmatically.
 
 ## Design Principles
 
@@ -73,7 +73,7 @@ import json, urllib.request
 
 URL = "https://raw.githubusercontent.com/aswin402/awesome-ui/main/data/resources.json"
 data = json.loads(urllib.request.urlopen(URL).read())
-matches = [item for item in data["items"] if item["category"] == "shadcn-react"]
+matches = [item for item in data["items"] if item["category"] == "shadcn-ui-blocks"]
 for item in matches[:5]:
     print(item["name"], "->", item["url"])
 ```

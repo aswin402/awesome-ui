@@ -53,70 +53,118 @@
   ],
   "categories": [
     {
-      "id": "shadcn-react",
-      "title": "Shadcn & React UI Libraries",
+      "id": "shadcn-ui-blocks",
+      "title": "Shadcn/UI Registries & Blocks",
       "emoji": "✨",
-      "description": "Component kits, blocks, and design systems for React, Next.js, Tailwind, and shadcn/ui."
+      "description": "shadcn/ui registries, drop-in blocks, dashboards, expansions, and terminal components."
     },
     {
-      "id": "ai-agent-ui",
-      "title": "AI & Agent UI Kits",
+      "id": "react-tailwind-ui",
+      "title": "React, Tailwind & Component Libraries",
+      "emoji": "⚛️",
+      "description": "Full component libraries, design systems, and multi-framework UI kits for React, Tailwind, Angular, and Svelte."
+    },
+    {
+      "id": "specialized-ui",
+      "title": "Charts, Audio & Gamification UI",
+      "emoji": "🎛️",
+      "description": "Domain-specific React UI components for charts, audio players, and leaderboards."
+    },
+    {
+      "id": "ai-agent-ui-kits",
+      "title": "AI Chat & Agent UI Kits",
       "emoji": "🤖",
-      "description": "Generative UI frameworks, chat/reasoning primitives, and design systems built for AI agents."
+      "description": "Generative UI frameworks, chat primitives, chain-of-thought displays, and MCP App blocks."
     },
     {
-      "id": "animations-motion",
-      "title": "Animations & Micro-Interactions",
+      "id": "ai-design-prompts",
+      "title": "AI Design Workspaces & Prompts",
+      "emoji": "🪄",
+      "description": "AI-first collaborative design workspaces, spec generators, and curated UI prompt libraries."
+    },
+    {
+      "id": "animation-engines",
+      "title": "Animation Engines & Motion Libraries",
+      "emoji": "⚡",
+      "description": "Core JavaScript/React animation engines, smooth scroll, Lottie, SVG drawing, and particle systems."
+    },
+    {
+      "id": "animated-react-components",
+      "title": "Animated React & Micro-Interaction Kits",
       "emoji": "🎞️",
-      "description": "Motion libraries, tactile micro-interactions, cursor effects, and kinetic UI components."
+      "description": "Copy-paste animated React/Tailwind components, beams, transitions, and tactile micro-interactions."
     },
     {
-      "id": "css-effects-loaders",
-      "title": "CSS Effects, Loaders & Toggles",
-      "emoji": "🎨",
-      "description": "Pure CSS/Tailwind snippets, loaders, buttons, toggles, and animated backgrounds."
+      "id": "cursors-scroll-css",
+      "title": "Cursors, Loaders, Toggles & CSS Effects",
+      "emoji": "🖱️",
+      "description": "Pure CSS/JS cursor trails, button animations, loaders, theme toggles, and animated backgrounds."
     },
     {
       "id": "3d-webgl-shaders",
       "title": "3D, WebGL & Shaders",
       "emoji": "🧊",
-      "description": "Three.js, R3F, shaders, WebGL VFX, physics engines, and interactive 3D tools."
+      "description": "Three.js, R3F postprocessing, WebGL VFX, shaders, Spline, and AI-to-3D tools."
+    },
+    {
+      "id": "canvas-physics-creative",
+      "title": "2D Canvas, Physics & Creative Coding",
+      "emoji": "🎮",
+      "description": "2D WebGL renderers, creative coding canvases, vector scripting, pixel VFX, and physics engines."
     },
     {
       "id": "flutter-ui",
       "title": "Flutter UI & Packages",
       "emoji": "📱",
-      "description": "Flutter widget libraries, design systems, and developer packages."
+      "description": "Flutter widget libraries, shadcn/Material/Cupertino kits, styling utilities, and pub.dev packages."
     },
     {
       "id": "icons-svgs",
       "title": "Icons & SVG Libraries",
       "emoji": "💠",
-      "description": "Static and animated vector icons, brand logos, and icon generators."
+      "description": "Static, hover-animated, and morphing vector icon libraries, brand SVG logos, and icon generators."
     },
     {
-      "id": "colors-gradients-fonts",
-      "title": "Colors, Gradients & Fonts",
+      "id": "colors-gradients-typography",
+      "title": "Colors, Gradients & Typography",
       "emoji": "🌈",
-      "description": "Color systems, mesh gradients, background patterns, and curated font pairings."
+      "description": "Color palette generators, mesh gradients, background patterns, and curated font pairings."
     },
     {
       "id": "design-inspiration",
       "title": "Design Inspiration & Galleries",
       "emoji": "👀",
-      "description": "Curated showcases of standout web design, SaaS landing pages, and UI patterns."
+      "description": "Curated showcases of standout web craft, SaaS landing pages, navbars, and UX flows."
     },
     {
-      "id": "design-tools-diagrams",
-      "title": "Design Tools, Kits & Diagrams",
+      "id": "design-tools-kits",
+      "title": "Prototyping, UI Kits & Image Tools",
       "emoji": "🛠️",
-      "description": "Prototyping tools, UI kits, mockups, diagram editors, and image utilities."
+      "description": "Open-source design tools, mockups, UI kits, illustrations, background removers, and checklists."
     },
     {
-      "id": "ui-design-skills",
-      "title": "UI & Design Agent Skills",
+      "id": "diagram-tools",
+      "title": "Diagrams & Visual Documentation",
+      "emoji": "📐",
+      "description": "Code-driven flowchart, statechart, draw.io, and AI diagramming tools."
+    },
+    {
+      "id": "skills-frontend-ui",
+      "title": "Skills: Frontend, React & Design Systems",
       "emoji": "🧩",
-      "description": "Installable agent skills and design guides that elevate AI-generated UI quality."
+      "description": "Agent skills for frontend craft, design systems, Tailwind, React/Next.js, and HTML artifacts."
+    },
+    {
+      "id": "skills-gsap-motion",
+      "title": "Skills: GSAP, Scroll & Motion",
+      "emoji": "🌀",
+      "description": "Installable agent skills for GSAP, ScrollTrigger, Motion, smooth scroll, and interactive SVGs."
+    },
+    {
+      "id": "skills-3d-diagrams",
+      "title": "Skills: 3D Web & Diagrams",
+      "emoji": "🗺️",
+      "description": "Agent skills for 3D WebGL/Spline experiences, draw.io diagrams, architecture visuals, and anatomy reveals."
     }
   ],
   "built_with": [
@@ -151,46 +199,17 @@
       "name": "21st.dev",
       "url": "https://21st.dev/community/components",
       "description": "Community marketplace and registry of polished React + shadcn/ui components.",
-      "category": "shadcn-react",
+      "category": "shadcn-ui-blocks",
       "tags": [
         "react",
         "shadcn"
       ]
     },
     {
-      "name": "8StarLabs UI",
-      "url": "https://ui.8starlabs.com/",
-      "description": "Modern React component library and design primitives.",
-      "category": "shadcn-react",
-      "tags": [
-        "react"
-      ]
-    },
-    {
-      "name": "Aceternity UI",
-      "url": "https://ui.aceternity.com/",
-      "description": "Animated React & Tailwind CSS component library built with Framer Motion.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
-        "tailwind",
-        "animated"
-      ]
-    },
-    {
-      "name": "affectUI",
-      "url": "https://www.affectui.com/components",
-      "description": "Modern React UI components focused on clean visual polish.",
-      "category": "shadcn-react",
-      "tags": [
-        "react"
-      ]
-    },
-    {
       "name": "Arc UI",
       "url": "https://uiarc.dev/components/button",
       "description": "Free animated React and shadcn/ui components.",
-      "category": "shadcn-react",
+      "category": "shadcn-ui-blocks",
       "tags": [
         "react",
         "shadcn",
@@ -198,37 +217,10 @@
       ]
     },
     {
-      "name": "Astryx UI",
-      "url": "https://astryx.atmeta.com/components",
-      "description": "Modern React component library for dashboards and web interfaces.",
-      "category": "shadcn-react",
-      "tags": [
-        "react"
-      ]
-    },
-    {
-      "name": "audio/ui",
-      "url": "https://www.audio-ui.dev/docs/components",
-      "description": "Specialized React UI components for audio players, waveforms, and media.",
-      "category": "shadcn-react",
-      "tags": [
-        "react"
-      ]
-    },
-    {
-      "name": "bigbullui",
-      "url": "https://ui.bigbullapp.com/docs/design",
-      "description": "Design system, tokens, icons, and React UI components.",
-      "category": "shadcn-react",
-      "tags": [
-        "react"
-      ]
-    },
-    {
       "name": "birobirobiro/awesome-shadcn-ui",
       "url": "https://github.com/birobirobiro/awesome-shadcn-ui",
       "description": "A curated list of awesome things related to shadcn/ui.",
-      "category": "shadcn-react",
+      "category": "shadcn-ui-blocks",
       "tags": [
         "oss",
         "react",
@@ -239,92 +231,17 @@
       "name": "blocks.so",
       "url": "https://blocks.so/",
       "description": "60+ free, clean shadcn/ui application and layout blocks for React.",
-      "category": "shadcn-react",
+      "category": "shadcn-ui-blocks",
       "tags": [
         "react",
         "shadcn"
       ]
     },
     {
-      "name": "BoardUI",
-      "url": "https://www.boardui.com/components",
-      "description": "React & Tailwind dashboard components, data tables, and filters.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
-        "tailwind"
-      ]
-    },
-    {
-      "name": "Build UI Recipes",
-      "url": "https://buildui.com/recipes",
-      "description": "Interactive React, Tailwind, and Framer Motion UI engineering recipes.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
-        "tailwind",
-        "animated"
-      ]
-    },
-    {
-      "name": "Componentry",
-      "url": "https://componentry.dev/docs",
-      "description": "Theme-first React UI component library with utility styling props.",
-      "category": "shadcn-react",
-      "tags": [
-        "react"
-      ]
-    },
-    {
-      "name": "coss ui",
-      "url": "https://coss.com/ui",
-      "description": "Polished accessible React UI primitives and scroll/particle components.",
-      "category": "shadcn-react",
-      "tags": [
-        "react"
-      ]
-    },
-    {
-      "name": "CUE Design",
-      "url": "https://www.cuedesign.space/",
-      "description": "Awwwards-inspired interactive UI components for creative web builders.",
-      "category": "shadcn-react",
-      "tags": []
-    },
-    {
-      "name": "daisyUI",
-      "url": "https://daisyui.com/",
-      "description": "Popular semantic component plugin and theme system for Tailwind CSS.",
-      "category": "shadcn-react",
-      "tags": [
-        "tailwind"
-      ]
-    },
-    {
-      "name": "Dissolve",
-      "url": "https://dissolve.rselmi.com/components/",
-      "description": "Cross-platform animated UI components for React and React Native.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
-        "animated"
-      ]
-    },
-    {
-      "name": "EasyFrontend",
-      "url": "https://easyfrontend.com/bootstrap",
-      "description": "Ready-to-use Bootstrap, React, and Tailwind HTML UI component blocks.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
-        "tailwind"
-      ]
-    },
-    {
       "name": "Efferd",
       "url": "https://efferd.com/blocks",
       "description": "Polished marketing and SaaS shadcn/ui blocks built with Tailwind CSS.",
-      "category": "shadcn-react",
+      "category": "shadcn-ui-blocks",
       "tags": [
         "react",
         "shadcn",
@@ -332,50 +249,10 @@
       ]
     },
     {
-      "name": "Flowbite React",
-      "url": "https://flowbite-react.com/",
-      "description": "Open-source React component library built on top of Tailwind CSS.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
-        "tailwind"
-      ]
-    },
-    {
-      "name": "Gelatin UI",
-      "url": "https://gelatinui.com/components/button-group",
-      "description": "Playful, tactile React & Tailwind UI components.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
-        "tailwind"
-      ]
-    },
-    {
-      "name": "Great UI",
-      "url": "https://www.great-ui.com/components",
-      "description": "Copy-paste Tailwind and React UI component library.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
-        "tailwind"
-      ]
-    },
-    {
-      "name": "HeroUI",
-      "url": "https://heroui.com/en/docs/react/components",
-      "description": "Accessible, fast React UI component library powered by Tailwind CSS.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
-        "tailwind"
-      ]
-    },
-    {
       "name": "Kibo UI",
       "url": "https://www.kibo-ui.com/components/color-picker",
       "description": "Composable, production-grade shadcn/ui components for React apps.",
-      "category": "shadcn-react",
+      "category": "shadcn-ui-blocks",
       "tags": [
         "react",
         "shadcn"
@@ -385,7 +262,7 @@
       "name": "Kobra Systems",
       "url": "https://kobra.systems/components/input-otp",
       "description": "Specialized shadcn/ui form and input components for React.",
-      "category": "shadcn-react",
+      "category": "shadcn-ui-blocks",
       "tags": [
         "react",
         "shadcn"
@@ -395,7 +272,7 @@
       "name": "Kokonut UI",
       "url": "https://kokonutui.com/docs/ai/ai-prompt",
       "description": "Copy-paste animated React & shadcn/ui components including AI inputs.",
-      "category": "shadcn-react",
+      "category": "shadcn-ui-blocks",
       "tags": [
         "react",
         "shadcn",
@@ -404,180 +281,34 @@
       ]
     },
     {
-      "name": "Landingfolio",
-      "url": "https://www.landingfolio.com/components",
-      "description": "Gallery of 4,600+ landing page inspirations and Tailwind/React UI components.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
-        "tailwind"
-      ]
-    },
-    {
       "name": "Launch UI",
       "url": "https://www.launchuicomponents.com/docs/components/badge",
       "description": "Landing page components and blocks built with React, shadcn/ui, and Tailwind.",
-      "category": "shadcn-react",
+      "category": "shadcn-ui-blocks",
       "tags": [
         "react",
         "shadcn",
         "tailwind"
-      ]
-    },
-    {
-      "name": "Magic UI",
-      "url": "https://magicui.design/docs/components/marquee",
-      "description": "Animated React components and templates built with Tailwind CSS and Motion.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
-        "tailwind",
-        "animated"
-      ]
-    },
-    {
-      "name": "Material Design 3",
-      "url": "https://m3.material.io/",
-      "description": "Google's official open-source design system, tokens, and component specs.",
-      "category": "shadcn-react",
-      "tags": []
-    },
-    {
-      "name": "Material Tailwind",
-      "url": "https://www.material-tailwind.com/docs/react/navbar",
-      "description": "React and HTML UI components blending Material Design with Tailwind CSS.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
-        "tailwind"
-      ]
-    },
-    {
-      "name": "MDBootstrap React",
-      "url": "https://mdbootstrap.com/docs/react/components/buttons/",
-      "description": "Material Design for Bootstrap UI kit and component suite for React.",
-      "category": "shadcn-react",
-      "tags": [
-        "react"
       ]
     },
     {
       "name": "MVPBlocks",
       "url": "https://blocks.mvp-subha.me/docs/pages/waitlist",
       "description": "Open-source shadcn/ui landing pages, waitlists, and SaaS UI blocks.",
-      "category": "shadcn-react",
+      "category": "shadcn-ui-blocks",
       "tags": [
         "react",
         "shadcn"
       ]
     },
     {
-      "name": "Nyx UI",
-      "url": "https://nyxui.com/components/music-player",
-      "description": "Modern animated React & Next.js UI components built on Tailwind CSS.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
-        "tailwind",
-        "animated"
-      ]
-    },
-    {
-      "name": "Origin UI (Angular)",
-      "url": "https://www.originui-ng.com/",
-      "description": "Tailwind CSS UI components ported for Angular and RadixNG.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
-        "tailwind"
-      ]
-    },
-    {
-      "name": "Pin UI",
-      "url": "https://www.pinui.xyz/components",
-      "description": "Clean copy-paste React UI component collection.",
-      "category": "shadcn-react",
-      "tags": [
-        "react"
-      ]
-    },
-    {
-      "name": "Pioneer UI",
-      "url": "https://www.pioneerui.com/docs/components/glow-card",
-      "description": "Modern animated React UI components and glow effects for Tailwind CSS.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
-        "tailwind",
-        "animated"
-      ]
-    },
-    {
-      "name": "Preline UI",
-      "url": "https://preline.co/docs/components/searchbox.html",
-      "description": "Open-source Tailwind CSS UI components, command palettes, and templates.",
-      "category": "shadcn-react",
-      "tags": [
-        "tailwind"
-      ]
-    },
-    {
-      "name": "Questera AI UI SDK",
-      "url": "https://docs.questera.ai/",
-      "description": "Gamification and leaderboard UI components for React and React Native.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
-        "ai"
-      ]
-    },
-    {
-      "name": "Rare UI",
-      "url": "https://www.rareui.com/components",
-      "description": "Animated React & Tailwind UI component collection.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
-        "tailwind",
-        "animated"
-      ]
-    },
-    {
-      "name": "React Bootstrap",
-      "url": "https://react-bootstrap.netlify.app/docs/components/navbar/",
-      "description": "Bootstrap components rebuilt from scratch as native React components.",
-      "category": "shadcn-react",
-      "tags": [
-        "react"
-      ]
-    },
-    {
-      "name": "ReactComponents",
-      "url": "https://www.reactcomponents.com/",
-      "description": "Searchable registry and showcase of community React UI components.",
-      "category": "shadcn-react",
-      "tags": [
-        "react"
-      ]
-    },
-    {
       "name": "ReUI",
       "url": "https://reui.io/components",
       "description": "Open-source React and Tailwind component library built for shadcn/ui.",
-      "category": "shadcn-react",
+      "category": "shadcn-ui-blocks",
       "tags": [
         "react",
         "shadcn",
-        "tailwind"
-      ]
-    },
-    {
-      "name": "Ruixen UI",
-      "url": "https://ruixen.com/docs/components",
-      "description": "Copy-paste modern React and Tailwind CSS component blocks.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
         "tailwind"
       ]
     },
@@ -585,7 +316,7 @@
       "name": "Shadcn Studio",
       "url": "https://shadcnstudio.com/blocks",
       "description": "Free and pro shadcn/ui blocks, dashboards, and themed component variants.",
-      "category": "shadcn-react",
+      "category": "shadcn-ui-blocks",
       "tags": [
         "react",
         "shadcn"
@@ -595,7 +326,7 @@
       "name": "Shadcn UI Blocks",
       "url": "https://www.shadcnui-blocks.com/blocks",
       "description": "Copy-paste shadcn/ui sections, tables, navbars, and marketing blocks.",
-      "category": "shadcn-react",
+      "category": "shadcn-ui-blocks",
       "tags": [
         "react",
         "shadcn"
@@ -605,9 +336,20 @@
       "name": "shadcn-labs/termcn",
       "url": "https://github.com/shadcn-labs/termcn",
       "description": "Beautiful terminal UI components, built on Ink and OpenTUI. 100% Free, Zero config, one command setup.",
-      "category": "shadcn-react",
+      "category": "shadcn-ui-blocks",
       "tags": [
         "oss",
+        "react",
+        "shadcn"
+      ]
+    },
+    {
+      "name": "shadcn.io",
+      "url": "https://www.shadcn.io/background/fireflies",
+      "description": "Community shadcn/ui animated backgrounds, effects, and component blocks.",
+      "category": "shadcn-ui-blocks",
+      "tags": [
+        "animated",
         "react",
         "shadcn"
       ]
@@ -616,7 +358,7 @@
       "name": "shadcn/ui",
       "url": "https://ui.shadcn.com/",
       "description": "Accessible, copy-paste React components built on Radix/Base UI and Tailwind.",
-      "category": "shadcn-react",
+      "category": "shadcn-ui-blocks",
       "tags": [
         "react",
         "shadcn",
@@ -627,7 +369,7 @@
       "name": "shadcn/ui Expansions",
       "url": "https://shadcnui-expansions.typeart.cc/docs/spinner",
       "description": "Community-built extra components extending shadcn/ui (spinners, selectors, etc.).",
-      "category": "shadcn-react",
+      "category": "shadcn-ui-blocks",
       "tags": [
         "react",
         "shadcn"
@@ -637,17 +379,357 @@
       "name": "ShadcnSpace",
       "url": "https://shadcnspace.com/",
       "description": "Free and pro shadcn/ui blocks, dashboards, and landing templates.",
-      "category": "shadcn-react",
+      "category": "shadcn-ui-blocks",
       "tags": [
         "react",
         "shadcn"
       ]
     },
     {
+      "name": "Spectrum UI",
+      "url": "https://ui.spectrumhq.in/docs/avatar-stack",
+      "description": "Open-source React and shadcn/ui components for modern web apps.",
+      "category": "shadcn-ui-blocks",
+      "tags": [
+        "react",
+        "shadcn"
+      ]
+    },
+    {
+      "name": "StackZero UI",
+      "url": "https://ui.stackzero.co/docs/blocks/product-variants",
+      "description": "E-commerce and SaaS React UI blocks designed for shadcn/ui.",
+      "category": "shadcn-ui-blocks",
+      "tags": [
+        "react",
+        "shadcn"
+      ]
+    },
+    {
+      "name": "Tailark",
+      "url": "https://tailark.com/blocks/quartz",
+      "description": "Modern Tailwind CSS and shadcn/ui marketing and SaaS blocks.",
+      "category": "shadcn-ui-blocks",
+      "tags": [
+        "react",
+        "shadcn",
+        "tailwind"
+      ]
+    },
+    {
+      "name": "uibrik",
+      "url": "https://uibrik.com/components/download-button",
+      "description": "Stateful shadcn/ui animated buttons and micro-interaction components.",
+      "category": "shadcn-ui-blocks",
+      "tags": [
+        "react",
+        "shadcn",
+        "animated"
+      ]
+    },
+    {
+      "name": "8StarLabs UI",
+      "url": "https://ui.8starlabs.com/",
+      "description": "Modern React component library and design primitives.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react"
+      ]
+    },
+    {
+      "name": "Aceternity UI",
+      "url": "https://ui.aceternity.com/",
+      "description": "Animated React & Tailwind CSS component library built with Framer Motion.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react",
+        "tailwind",
+        "animated"
+      ]
+    },
+    {
+      "name": "affectUI",
+      "url": "https://www.affectui.com/components",
+      "description": "Modern React UI components focused on clean visual polish.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react"
+      ]
+    },
+    {
+      "name": "Astryx UI",
+      "url": "https://astryx.atmeta.com/components",
+      "description": "Modern React component library for dashboards and web interfaces.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react"
+      ]
+    },
+    {
+      "name": "bigbullui",
+      "url": "https://ui.bigbullapp.com/docs/design",
+      "description": "Design system, tokens, icons, and React UI components.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react"
+      ]
+    },
+    {
+      "name": "BoardUI",
+      "url": "https://www.boardui.com/components",
+      "description": "React & Tailwind dashboard components, data tables, and filters.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react",
+        "tailwind"
+      ]
+    },
+    {
+      "name": "Build UI Recipes",
+      "url": "https://buildui.com/recipes",
+      "description": "Interactive React, Tailwind, and Framer Motion UI engineering recipes.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react",
+        "tailwind",
+        "animated"
+      ]
+    },
+    {
+      "name": "Componentry",
+      "url": "https://componentry.dev/docs",
+      "description": "Theme-first React UI component library with utility styling props.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react"
+      ]
+    },
+    {
+      "name": "coss ui",
+      "url": "https://coss.com/ui",
+      "description": "Polished accessible React UI primitives and scroll/particle components.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react"
+      ]
+    },
+    {
+      "name": "CUE Design",
+      "url": "https://www.cuedesign.space/",
+      "description": "Awwwards-inspired interactive UI components for creative web builders.",
+      "category": "react-tailwind-ui",
+      "tags": []
+    },
+    {
+      "name": "daisyUI",
+      "url": "https://daisyui.com/",
+      "description": "Popular semantic component plugin and theme system for Tailwind CSS.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "tailwind"
+      ]
+    },
+    {
+      "name": "Dissolve",
+      "url": "https://dissolve.rselmi.com/components/",
+      "description": "Cross-platform animated UI components for React and React Native.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react",
+        "animated"
+      ]
+    },
+    {
+      "name": "EasyFrontend",
+      "url": "https://easyfrontend.com/bootstrap",
+      "description": "Ready-to-use Bootstrap, React, and Tailwind HTML UI component blocks.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react",
+        "tailwind"
+      ]
+    },
+    {
+      "name": "Flowbite React",
+      "url": "https://flowbite-react.com/",
+      "description": "Open-source React component library built on top of Tailwind CSS.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react",
+        "tailwind"
+      ]
+    },
+    {
+      "name": "Gelatin UI",
+      "url": "https://gelatinui.com/components/button-group",
+      "description": "Playful, tactile React & Tailwind UI components.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react",
+        "tailwind"
+      ]
+    },
+    {
+      "name": "Great UI",
+      "url": "https://www.great-ui.com/components",
+      "description": "Copy-paste Tailwind and React UI component library.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react",
+        "tailwind"
+      ]
+    },
+    {
+      "name": "HeroUI",
+      "url": "https://heroui.com/en/docs/react/components",
+      "description": "Accessible, fast React UI component library powered by Tailwind CSS.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react",
+        "tailwind"
+      ]
+    },
+    {
+      "name": "Landingfolio",
+      "url": "https://www.landingfolio.com/components",
+      "description": "Gallery of 4,600+ landing page inspirations and Tailwind/React UI components.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react",
+        "tailwind"
+      ]
+    },
+    {
+      "name": "Magic UI",
+      "url": "https://magicui.design/docs/components/marquee",
+      "description": "Animated React components and templates built with Tailwind CSS and Motion.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react",
+        "tailwind",
+        "animated"
+      ]
+    },
+    {
+      "name": "Material Design 3",
+      "url": "https://m3.material.io/",
+      "description": "Google's official open-source design system, tokens, and component specs.",
+      "category": "react-tailwind-ui",
+      "tags": []
+    },
+    {
+      "name": "Material Tailwind",
+      "url": "https://www.material-tailwind.com/docs/react/navbar",
+      "description": "React and HTML UI components blending Material Design with Tailwind CSS.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react",
+        "tailwind"
+      ]
+    },
+    {
+      "name": "MDBootstrap React",
+      "url": "https://mdbootstrap.com/docs/react/components/buttons/",
+      "description": "Material Design for Bootstrap UI kit and component suite for React.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react"
+      ]
+    },
+    {
+      "name": "Nyx UI",
+      "url": "https://nyxui.com/components/music-player",
+      "description": "Modern animated React & Next.js UI components built on Tailwind CSS.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react",
+        "tailwind",
+        "animated"
+      ]
+    },
+    {
+      "name": "Origin UI (Angular)",
+      "url": "https://www.originui-ng.com/",
+      "description": "Tailwind CSS UI components ported for Angular and RadixNG.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react",
+        "tailwind"
+      ]
+    },
+    {
+      "name": "Pin UI",
+      "url": "https://www.pinui.xyz/components",
+      "description": "Clean copy-paste React UI component collection.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react"
+      ]
+    },
+    {
+      "name": "Pioneer UI",
+      "url": "https://www.pioneerui.com/docs/components/glow-card",
+      "description": "Modern animated React UI components and glow effects for Tailwind CSS.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react",
+        "tailwind",
+        "animated"
+      ]
+    },
+    {
+      "name": "Preline UI",
+      "url": "https://preline.co/docs/components/searchbox.html",
+      "description": "Open-source Tailwind CSS UI components, command palettes, and templates.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "tailwind"
+      ]
+    },
+    {
+      "name": "Rare UI",
+      "url": "https://www.rareui.com/components",
+      "description": "Animated React & Tailwind UI component collection.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react",
+        "tailwind",
+        "animated"
+      ]
+    },
+    {
+      "name": "React Bootstrap",
+      "url": "https://react-bootstrap.netlify.app/docs/components/navbar/",
+      "description": "Bootstrap components rebuilt from scratch as native React components.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react"
+      ]
+    },
+    {
+      "name": "ReactComponents",
+      "url": "https://www.reactcomponents.com/",
+      "description": "Searchable registry and showcase of community React UI components.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react"
+      ]
+    },
+    {
+      "name": "Ruixen UI",
+      "url": "https://ruixen.com/docs/components",
+      "description": "Copy-paste modern React and Tailwind CSS component blocks.",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react",
+        "tailwind"
+      ]
+    },
+    {
       "name": "Skiper UI",
       "url": "https://skiper-ui.com/components",
       "description": "Uncommon animated React components and micro-interactions for modern sites.",
-      "category": "shadcn-react",
+      "category": "react-tailwind-ui",
       "tags": [
         "react",
         "animated"
@@ -657,7 +739,7 @@
       "name": "SmoothUI",
       "url": "https://smoothui.dev/docs/components",
       "description": "Fluid animated React & Tailwind components including AI UI elements.",
-      "category": "shadcn-react",
+      "category": "react-tailwind-ui",
       "tags": [
         "react",
         "tailwind",
@@ -669,7 +751,7 @@
       "name": "Space UI",
       "url": "https://www.spaceui.one/components",
       "description": "Animated visual components and interactive orbs for React & Tailwind.",
-      "category": "shadcn-react",
+      "category": "react-tailwind-ui",
       "tags": [
         "react",
         "tailwind",
@@ -677,67 +759,36 @@
       ]
     },
     {
-      "name": "Spectrum UI",
-      "url": "https://ui.spectrumhq.in/docs/avatar-stack",
-      "description": "Open-source React and shadcn/ui components for modern web apps.",
-      "category": "shadcn-react",
+      "name": "Svelte Bits",
+      "url": "https://sveltebits.xyz/",
+      "description": "Animated UI components and micro-interactions built natively for Svelte.",
+      "category": "react-tailwind-ui",
       "tags": [
-        "react",
-        "shadcn"
-      ]
-    },
-    {
-      "name": "StackZero UI",
-      "url": "https://ui.stackzero.co/docs/blocks/product-variants",
-      "description": "E-commerce and SaaS React UI blocks designed for shadcn/ui.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
-        "shadcn"
-      ]
-    },
-    {
-      "name": "Tailark",
-      "url": "https://tailark.com/blocks/quartz",
-      "description": "Modern Tailwind CSS and shadcn/ui marketing and SaaS blocks.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
-        "shadcn",
-        "tailwind"
+        "animated"
       ]
     },
     {
       "name": "The Component Gallery",
       "url": "https://component.gallery/",
       "description": "Reference index of UI components across real-world design systems.",
-      "category": "shadcn-react",
+      "category": "react-tailwind-ui",
       "tags": []
     },
     {
       "name": "TheMicro",
       "url": "https://the-micro.vercel.app/",
       "description": "Minimalist micro-component showcase for React and Tailwind.",
-      "category": "shadcn-react",
+      "category": "react-tailwind-ui",
       "tags": [
         "react",
         "tailwind"
       ]
     },
     {
-      "name": "Trophy UI",
-      "url": "https://ui.trophy.so/docs/components/leaderboard-podium",
-      "description": "Gamification UI components (leaderboards, streaks, badges) for React.",
-      "category": "shadcn-react",
-      "tags": [
-        "react"
-      ]
-    },
-    {
       "name": "UI-Layouts",
       "url": "https://www.ui-layouts.com/components",
       "description": "Open-source animated React, Tailwind, and R3F layout components.",
-      "category": "shadcn-react",
+      "category": "react-tailwind-ui",
       "tags": [
         "react",
         "tailwind",
@@ -746,21 +797,10 @@
       ]
     },
     {
-      "name": "uibrik",
-      "url": "https://uibrik.com/components/download-button",
-      "description": "Stateful shadcn/ui animated buttons and micro-interaction components.",
-      "category": "shadcn-react",
-      "tags": [
-        "react",
-        "shadcn",
-        "animated"
-      ]
-    },
-    {
       "name": "Vengeance UI",
       "url": "https://www.vengenceui.com/components/expandable-bento-grid",
       "description": "Animated React & Tailwind UI components (bento grids, books, reveals).",
-      "category": "shadcn-react",
+      "category": "react-tailwind-ui",
       "tags": [
         "react",
         "tailwind",
@@ -771,7 +811,46 @@
       "name": "Watermelon UI",
       "url": "https://ui.watermelon.sh/home",
       "description": "React dashboard blocks, charts, and interactive UI components.",
-      "category": "shadcn-react",
+      "category": "react-tailwind-ui",
+      "tags": [
+        "react"
+      ]
+    },
+    {
+      "name": "audio/ui",
+      "url": "https://www.audio-ui.dev/docs/components",
+      "description": "Specialized React UI components for audio players, waveforms, and media.",
+      "category": "specialized-ui",
+      "tags": [
+        "react"
+      ]
+    },
+    {
+      "name": "Evil Charts",
+      "url": "https://evilcharts.com/",
+      "description": "Beautiful, animated React chart components built for shadcn/ui.",
+      "category": "specialized-ui",
+      "tags": [
+        "animated",
+        "react",
+        "shadcn"
+      ]
+    },
+    {
+      "name": "Questera AI UI SDK",
+      "url": "https://docs.questera.ai/",
+      "description": "Gamification and leaderboard UI components for React and React Native.",
+      "category": "specialized-ui",
+      "tags": [
+        "react",
+        "ai"
+      ]
+    },
+    {
+      "name": "Trophy UI",
+      "url": "https://ui.trophy.so/docs/components/leaderboard-podium",
+      "description": "Gamification UI components (leaderboards, streaks, badges) for React.",
+      "category": "specialized-ui",
       "tags": [
         "react"
       ]
@@ -780,7 +859,7 @@
       "name": "a2ui-project/a2ui",
       "url": "https://github.com/a2ui-project/a2ui",
       "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
-      "category": "ai-agent-ui",
+      "category": "ai-agent-ui-kits",
       "tags": [
         "oss",
         "ai",
@@ -792,7 +871,7 @@
       "name": "Agentic UI (agenticui.dev)",
       "url": "https://agenticui.dev/primitives/checkbox",
       "description": "Accessible UI primitives built specifically for agentic web interfaces.",
-      "category": "ai-agent-ui",
+      "category": "ai-agent-ui-kits",
       "tags": [
         "ai"
       ]
@@ -801,7 +880,7 @@
       "name": "Agentic UI (agenticui.in)",
       "url": "https://agenticui.in/prompts/components",
       "description": "360+ animated React UI components and prompts tailored for AI agents.",
-      "category": "ai-agent-ui",
+      "category": "ai-agent-ui-kits",
       "tags": [
         "ai",
         "react",
@@ -812,7 +891,7 @@
       "name": "AI SDK Agents Components",
       "url": "https://www.aisdkagents.com/ai-components",
       "description": "Pre-built React components for AI chat, tool calls, and agent forms.",
-      "category": "ai-agent-ui",
+      "category": "ai-agent-ui-kits",
       "tags": [
         "ai",
         "react"
@@ -822,7 +901,7 @@
       "name": "AI SDK Elements",
       "url": "https://elements.ai-sdk.dev/components/attachments",
       "description": "Official Vercel AI SDK UI primitives for chat, attachments, and context.",
-      "category": "ai-agent-ui",
+      "category": "ai-agent-ui-kits",
       "tags": [
         "ai"
       ]
@@ -831,7 +910,7 @@
       "name": "AICSS",
       "url": "https://www.aicss.dev/components/ai-agent-input",
       "description": "Copy-paste React UI components tailored for AI agents, approvals, and reasoning.",
-      "category": "ai-agent-ui",
+      "category": "ai-agent-ui-kits",
       "tags": [
         "ai",
         "react",
@@ -842,7 +921,7 @@
       "name": "assistant-ui",
       "url": "https://www.assistant-ui.com/",
       "description": "Leading open-source React component library for AI chat and agent UIs.",
-      "category": "ai-agent-ui",
+      "category": "ai-agent-ui-kits",
       "tags": [
         "ai",
         "react"
@@ -852,7 +931,7 @@
       "name": "Beautiful UI",
       "url": "https://www.beautifului.dev/",
       "description": "Crafted UI primitives built specifically for AI-native web interfaces.",
-      "category": "ai-agent-ui",
+      "category": "ai-agent-ui-kits",
       "tags": [
         "ai"
       ]
@@ -861,26 +940,17 @@
       "name": "Benday",
       "url": "https://benday.kacemmathlouthi.dev/",
       "description": "Halftone logo animation generator for custom AI thinking indicators.",
-      "category": "ai-agent-ui",
+      "category": "ai-agent-ui-kits",
       "tags": [
         "ai",
         "animated"
       ]
     },
     {
-      "name": "Design Prompts",
-      "url": "https://www.designprompts.dev/",
-      "description": "AI-powered design style explorer with curated visual aesthetic prompts.",
-      "category": "ai-agent-ui",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
       "name": "iOfficeAI/AionUi",
       "url": "https://github.com/iOfficeAI/AionUi",
       "description": "Open-source unified desktop GUI for running and managing local AI coding agents.",
-      "category": "ai-agent-ui",
+      "category": "ai-agent-ui-kits",
       "tags": [
         "oss",
         "ai"
@@ -890,74 +960,26 @@
       "name": "LiveKit Agents UI",
       "url": "https://livekit.com/products/agents-ui",
       "description": "Pre-built React UI components for real-time voice and multimodal AI agents.",
-      "category": "ai-agent-ui",
+      "category": "ai-agent-ui-kits",
       "tags": [
         "ai",
         "react"
       ]
     },
     {
-      "name": "Lucian UX/UI Prompt",
-      "url": "https://lucianlabs.dev/en/uxui-prompt/",
-      "description": "Structured UX/UI design prompt framework for AI coding tools.",
-      "category": "ai-agent-ui",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "name": "marked.dev",
-      "url": "https://marked.dev/",
-      "description": "Curated design taste profiles and visual references for coding agents.",
-      "category": "ai-agent-ui",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
       "name": "mcpcn",
       "url": "https://www.mcpcn.dev/docs/blocks/map/map-carousel",
       "description": "UI blocks and interactive components designed for MCP Apps.",
-      "category": "ai-agent-ui",
+      "category": "ai-agent-ui-kits",
       "tags": [
         "ai"
-      ]
-    },
-    {
-      "name": "Morphen",
-      "url": "https://www.morphen.ai/dashboard",
-      "description": "Turn UI designs and visual references into AI-ready implementation specs.",
-      "category": "ai-agent-ui",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "name": "MotionSites AI",
-      "url": "https://motionsites.ai/",
-      "description": "Curated premium website design and animation prompts for AI builders.",
-      "category": "ai-agent-ui",
-      "tags": [
-        "ai",
-        "animated"
-      ]
-    },
-    {
-      "name": "nexu-io/open-design",
-      "url": "https://github.com/nexu-io/open-design",
-      "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-      "category": "ai-agent-ui",
-      "tags": [
-        "oss",
-        "ai",
-        "animated"
       ]
     },
     {
       "name": "SakaniUI",
       "url": "https://www.sakaniui.com/docs/components/chain-of-thought",
       "description": "React design system featuring AI reasoning and chain-of-thought components.",
-      "category": "ai-agent-ui",
+      "category": "ai-agent-ui-kits",
       "tags": [
         "ai",
         "react"
@@ -967,7 +989,7 @@
       "name": "Scrim UI",
       "url": "https://scrimui.dev/resources/assistant-ui",
       "description": "Curated directory of modern AI and React component libraries.",
-      "category": "ai-agent-ui",
+      "category": "ai-agent-ui-kits",
       "tags": [
         "ai",
         "react"
@@ -977,7 +999,7 @@
       "name": "theswerd/brainless",
       "url": "https://github.com/theswerd/brainless",
       "description": "Claude Code, Codex, and Grok interfaces as shadcn components.",
-      "category": "ai-agent-ui",
+      "category": "ai-agent-ui-kits",
       "tags": [
         "oss",
         "ai",
@@ -986,136 +1008,89 @@
       ]
     },
     {
-      "name": "TypeUI",
-      "url": "https://www.typeui.sh/",
-      "description": "UI component toolkit built for Codex, Claude Code, and Cursor workflows.",
-      "category": "ai-agent-ui",
-      "tags": [
-        "ai",
-        "animated"
-      ]
-    },
-    {
       "name": "vercel-labs/json-render",
       "url": "https://github.com/vercel-labs/json-render",
       "description": "The Generative UI framework.",
-      "category": "ai-agent-ui",
+      "category": "ai-agent-ui-kits",
       "tags": [
         "oss",
         "ai"
       ]
     },
     {
-      "name": "VibePrompt",
-      "url": "https://vibeprompts.dev/",
-      "description": "Curated UI prompt library paired with Tailwind CSS component snippets.",
-      "category": "ai-agent-ui",
+      "name": "Design Prompts",
+      "url": "https://www.designprompts.dev/",
+      "description": "AI-powered design style explorer with curated visual aesthetic prompts.",
+      "category": "ai-design-prompts",
       "tags": [
-        "ai",
-        "tailwind"
+        "ai"
       ]
     },
     {
-      "name": "90's Cursor Effects",
-      "url": "https://tholman.com/cursor-effects/",
-      "description": "Playful retro JavaScript cursor trails and pointer micro-effects.",
-      "category": "animations-motion",
+      "name": "Lucian UX/UI Prompt",
+      "url": "https://lucianlabs.dev/en/uxui-prompt/",
+      "description": "Structured UX/UI design prompt framework for AI coding tools.",
+      "category": "ai-design-prompts",
       "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "marked.dev",
+      "url": "https://marked.dev/",
+      "description": "Curated design taste profiles and visual references for coding agents.",
+      "category": "ai-design-prompts",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "Morphen",
+      "url": "https://www.morphen.ai/dashboard",
+      "description": "Turn UI designs and visual references into AI-ready implementation specs.",
+      "category": "ai-design-prompts",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "MotionSites AI",
+      "url": "https://motionsites.ai/",
+      "description": "Curated premium website design and animation prompts for AI builders.",
+      "category": "ai-design-prompts",
+      "tags": [
+        "ai",
         "animated"
       ]
     },
     {
-      "name": "AIMRAN Library",
-      "url": "https://library.aimran.es/",
-      "description": "800+ free animated UI components and micro-effects in HTML, CSS & React.",
-      "category": "animations-motion",
+      "name": "nexu-io/open-design",
+      "url": "https://github.com/nexu-io/open-design",
+      "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+      "category": "ai-design-prompts",
       "tags": [
-        "animated",
-        "react",
-        "tailwind"
+        "oss",
+        "ai",
+        "animated"
       ]
     },
     {
-      "name": "Amicro",
-      "url": "https://amicro.dev/",
-      "description": "Small, crisp React micro-interaction and motion components.",
-      "category": "animations-motion",
+      "name": "TypeUI",
+      "url": "https://www.typeui.sh/",
+      "description": "UI component toolkit built for Codex, Claude Code, and Cursor workflows.",
+      "category": "ai-design-prompts",
       "tags": [
-        "animated",
-        "react"
+        "ai",
+        "animated"
       ]
     },
     {
-      "name": "Animata",
-      "url": "https://animata.design/components",
-      "description": "Hand-crafted animated Tailwind CSS & React components and interactions.",
-      "category": "animations-motion",
+      "name": "VibePrompt",
+      "url": "https://vibeprompts.dev/",
+      "description": "Curated UI prompt library paired with Tailwind CSS component snippets.",
+      "category": "ai-design-prompts",
       "tags": [
-        "animated",
-        "react",
-        "tailwind"
-      ]
-    },
-    {
-      "name": "AnimateKit UI",
-      "url": "https://animateui.xyz/",
-      "description": "Lightweight open-source React & Tailwind CSS animated UI components.",
-      "category": "animations-motion",
-      "tags": [
-        "animated",
-        "react",
-        "tailwind"
-      ]
-    },
-    {
-      "name": "ApexUI",
-      "url": "https://apex-ui.in/components/dot-wave-background",
-      "description": "Animated React components and interactive backgrounds for Tailwind CSS.",
-      "category": "animations-motion",
-      "tags": [
-        "animated",
-        "react",
-        "tailwind"
-      ]
-    },
-    {
-      "name": "Bencho",
-      "url": "https://bencho.dev/",
-      "description": "Interactive React UI components and tactile micro-interactions.",
-      "category": "animations-motion",
-      "tags": [
-        "animated",
-        "react"
-      ]
-    },
-    {
-      "name": "beUI",
-      "url": "https://beui.dev/",
-      "description": "Animated UI components for React, Next.js, and React Native.",
-      "category": "animations-motion",
-      "tags": [
-        "animated",
-        "react"
-      ]
-    },
-    {
-      "name": "CSS Button Animations (DEV)",
-      "url": "https://dev.to/webdeasy/top-20-css-buttons-animations-f41",
-      "description": "Collection of 75 animated pure CSS button patterns.",
-      "category": "animations-motion",
-      "tags": [
-        "animated",
-        "tailwind"
-      ]
-    },
-    {
-      "name": "Cursify",
-      "url": "https://cursify.ui-layouts.com/components/interactive-dots",
-      "description": "Interactive animated cursor components for React and Tailwind CSS.",
-      "category": "animations-motion",
-      "tags": [
-        "animated",
-        "react",
+        "ai",
         "tailwind"
       ]
     },
@@ -1123,7 +1098,7 @@
       "name": "Danilaa1/slot-text",
       "url": "https://github.com/Danilaa1/slot-text",
       "description": "Dependency-free text roll animation for vanilla JS, React, and Vue.",
-      "category": "animations-motion",
+      "category": "animation-engines",
       "tags": [
         "oss",
         "animated",
@@ -1134,48 +1109,224 @@
       "name": "darkroomengineering/lenis",
       "url": "https://github.com/darkroomengineering/lenis",
       "description": "Smooth scroll as it should be.",
-      "category": "animations-motion",
+      "category": "animation-engines",
       "tags": [
         "oss",
         "animated"
       ]
     },
     {
-      "name": "DhvanilPatel/swarm-cursors",
-      "url": "https://github.com/DhvanilPatel/swarm-cursors",
-      "description": "Open-source repository DhvanilPatel/swarm-cursors.",
-      "category": "animations-motion",
+      "name": "greensock/GSAP",
+      "url": "https://github.com/greensock/GSAP",
+      "description": "GSAP (GreenSock Animation Platform), a JavaScript animation library for the modern web.",
+      "category": "animation-engines",
       "tags": [
         "oss",
         "animated"
       ]
     },
     {
-      "name": "easeUI",
-      "url": "https://easeui.dev/",
-      "description": "Animated React components and smooth transitions for modern web apps.",
-      "category": "animations-motion",
+      "name": "juliangarnier/anime",
+      "url": "https://github.com/juliangarnier/anime",
+      "description": "JavaScript animation engine.",
+      "category": "animation-engines",
+      "tags": [
+        "oss",
+        "animated"
+      ]
+    },
+    {
+      "name": "LottieFiles",
+      "url": "https://lottiefiles.com/",
+      "description": "Lightweight JSON-based vector animations for web, React, and mobile apps.",
+      "category": "animation-engines",
       "tags": [
         "animated",
         "react"
       ]
     },
     {
-      "name": "Evil Charts",
-      "url": "https://evilcharts.com/",
-      "description": "Beautiful, animated React chart components built for shadcn/ui.",
-      "category": "animations-motion",
+      "name": "Lottieflow",
+      "url": "https://finsweet.com/lottieflow/category",
+      "description": "Free customizable Lottie icon animations curated by Finsweet.",
+      "category": "animation-engines",
+      "tags": [
+        "animated"
+      ]
+    },
+    {
+      "name": "lucasmarkes/hairline",
+      "url": "https://github.com/lucasmarkes/hairline",
+      "description": "Isometric line figures that answer the pointer. For React and for anything with a DOM.",
+      "category": "animation-engines",
+      "tags": [
+        "oss",
+        "animated",
+        "react"
+      ]
+    },
+    {
+      "name": "mattboldt/typed.js",
+      "url": "https://github.com/mattboldt/typed.js",
+      "description": "A JavaScript Typing Animation Library.",
+      "category": "animation-engines",
+      "tags": [
+        "oss",
+        "animated"
+      ]
+    },
+    {
+      "name": "maxwellito/vivus",
+      "url": "https://github.com/maxwellito/vivus",
+      "description": "JavaScript library to make drawing animation on SVG.",
+      "category": "animation-engines",
+      "tags": [
+        "oss",
+        "animated"
+      ]
+    },
+    {
+      "name": "mojs/mojs",
+      "url": "https://github.com/mojs/mojs",
+      "description": "The motion graphics toolbelt for the web.",
+      "category": "animation-engines",
+      "tags": [
+        "oss",
+        "animated"
+      ]
+    },
+    {
+      "name": "motiondivision/motion",
+      "url": "https://github.com/motiondivision/motion",
+      "description": "A modern animation library for React and JavaScript.",
+      "category": "animation-engines",
+      "tags": [
+        "oss",
+        "animated",
+        "react"
+      ]
+    },
+    {
+      "name": "pmndrs/react-spring",
+      "url": "https://github.com/pmndrs/react-spring",
+      "description": "A spring physics based React animation library.",
+      "category": "animation-engines",
+      "tags": [
+        "oss",
+        "animated",
+        "react"
+      ]
+    },
+    {
+      "name": "StewdioAI/blank-page",
+      "url": "https://github.com/StewdioAI/blank-page",
+      "description": "A repository for expand-motion.",
+      "category": "animation-engines",
+      "tags": [
+        "oss",
+        "animated"
+      ]
+    },
+    {
+      "name": "tsparticles/tsparticles",
+      "url": "https://github.com/tsparticles/tsparticles",
+      "description": "tsParticles - Easily create highly customizable JavaScript particles effects, confetti explosions and fireworks animations and use them as animated backgrounds for your website. Ready to use components available for React.js, Vue.js (2.x and 3.x), Angular, Svelte, jQuery, Preact, Inferno, Solid, Riot and Web Components.",
+      "category": "animation-engines",
+      "tags": [
+        "oss",
+        "animated",
+        "react"
+      ]
+    },
+    {
+      "name": "AIMRAN Library",
+      "url": "https://library.aimran.es/",
+      "description": "800+ free animated UI components and micro-effects in HTML, CSS & React.",
+      "category": "animated-react-components",
       "tags": [
         "animated",
         "react",
-        "shadcn"
+        "tailwind"
+      ]
+    },
+    {
+      "name": "Amicro",
+      "url": "https://amicro.dev/",
+      "description": "Small, crisp React micro-interaction and motion components.",
+      "category": "animated-react-components",
+      "tags": [
+        "animated",
+        "react"
+      ]
+    },
+    {
+      "name": "Animata",
+      "url": "https://animata.design/components",
+      "description": "Hand-crafted animated Tailwind CSS & React components and interactions.",
+      "category": "animated-react-components",
+      "tags": [
+        "animated",
+        "react",
+        "tailwind"
+      ]
+    },
+    {
+      "name": "AnimateKit UI",
+      "url": "https://animateui.xyz/",
+      "description": "Lightweight open-source React & Tailwind CSS animated UI components.",
+      "category": "animated-react-components",
+      "tags": [
+        "animated",
+        "react",
+        "tailwind"
+      ]
+    },
+    {
+      "name": "ApexUI",
+      "url": "https://apex-ui.in/components/dot-wave-background",
+      "description": "Animated React components and interactive backgrounds for Tailwind CSS.",
+      "category": "animated-react-components",
+      "tags": [
+        "animated",
+        "react",
+        "tailwind"
+      ]
+    },
+    {
+      "name": "Bencho",
+      "url": "https://bencho.dev/",
+      "description": "Interactive React UI components and tactile micro-interactions.",
+      "category": "animated-react-components",
+      "tags": [
+        "animated",
+        "react"
+      ]
+    },
+    {
+      "name": "beUI",
+      "url": "https://beui.dev/",
+      "description": "Animated UI components for React, Next.js, and React Native.",
+      "category": "animated-react-components",
+      "tags": [
+        "animated",
+        "react"
+      ]
+    },
+    {
+      "name": "easeUI",
+      "url": "https://easeui.dev/",
+      "description": "Animated React components and smooth transitions for modern web apps.",
+      "category": "animated-react-components",
+      "tags": [
+        "animated",
+        "react"
       ]
     },
     {
       "name": "Fancy Components",
       "url": "https://www.fancycomponents.dev/",
       "description": "Creative, playful animated React components and micro-interactions.",
-      "category": "animations-motion",
+      "category": "animated-react-components",
       "tags": [
         "animated",
         "react"
@@ -1185,27 +1336,17 @@
       "name": "Framer Burn Transition",
       "url": "https://framer.university/resources/burn-transition-component-for-framer",
       "description": "Shader-based burn transition component resource for Framer.",
-      "category": "animations-motion",
+      "category": "animated-react-components",
       "tags": [
         "animated",
         "3d"
       ]
     },
     {
-      "name": "greensock/GSAP",
-      "url": "https://github.com/greensock/GSAP",
-      "description": "GSAP (GreenSock Animation Platform), a JavaScript animation library for the modern web.",
-      "category": "animations-motion",
-      "tags": [
-        "oss",
-        "animated"
-      ]
-    },
-    {
       "name": "Hover.dev",
       "url": "https://www.hover.dev/components/features",
       "description": "Animated React and Tailwind CSS components built with Framer Motion.",
-      "category": "animations-motion",
+      "category": "animated-react-components",
       "tags": [
         "animated",
         "react",
@@ -1216,7 +1357,7 @@
       "name": "imskyleen/animate-ui",
       "url": "https://github.com/imskyleen/animate-ui",
       "description": "Fully animated, open-source component distribution built with React, TypeScript, Tailwind CSS, Motion, and Shadcn CLI. Browse a list of components you can install, modify, and use in your projects.",
-      "category": "animations-motion",
+      "category": "animated-react-components",
       "tags": [
         "oss",
         "animated",
@@ -1229,7 +1370,7 @@
       "name": "Joly UI",
       "url": "https://www.jolyui.dev/docs/components/creative/animated-beam",
       "description": "Creative animated React & Tailwind components including beams and effects.",
-      "category": "animations-motion",
+      "category": "animated-react-components",
       "tags": [
         "animated",
         "react",
@@ -1237,20 +1378,10 @@
       ]
     },
     {
-      "name": "juliangarnier/anime",
-      "url": "https://github.com/juliangarnier/anime",
-      "description": "JavaScript animation engine.",
-      "category": "animations-motion",
-      "tags": [
-        "oss",
-        "animated"
-      ]
-    },
-    {
       "name": "Kryptonite UI",
       "url": "https://kryptonite-ui.vercel.app/",
       "description": "Animated React components for Next.js and Tailwind CSS.",
-      "category": "animations-motion",
+      "category": "animated-react-components",
       "tags": [
         "animated",
         "react",
@@ -1261,77 +1392,17 @@
       "name": "Libraries.dev",
       "url": "https://libraries.dev/beam",
       "description": "Focused animated React micro-components (beams, thinking orbs, indicators).",
-      "category": "animations-motion",
+      "category": "animated-react-components",
       "tags": [
         "animated",
         "react"
-      ]
-    },
-    {
-      "name": "LottieFiles",
-      "url": "https://lottiefiles.com/",
-      "description": "Lightweight JSON-based vector animations for web, React, and mobile apps.",
-      "category": "animations-motion",
-      "tags": [
-        "animated",
-        "react"
-      ]
-    },
-    {
-      "name": "Lottieflow",
-      "url": "https://finsweet.com/lottieflow/category",
-      "description": "Free customizable Lottie icon animations curated by Finsweet.",
-      "category": "animations-motion",
-      "tags": [
-        "animated"
-      ]
-    },
-    {
-      "name": "lucasmarkes/hairline",
-      "url": "https://github.com/lucasmarkes/hairline",
-      "description": "Isometric line figures that answer the pointer. For React and for anything with a DOM.",
-      "category": "animations-motion",
-      "tags": [
-        "oss",
-        "animated",
-        "react"
-      ]
-    },
-    {
-      "name": "mattboldt/typed.js",
-      "url": "https://github.com/mattboldt/typed.js",
-      "description": "A JavaScript Typing Animation Library.",
-      "category": "animations-motion",
-      "tags": [
-        "oss",
-        "animated"
-      ]
-    },
-    {
-      "name": "maxwellito/vivus",
-      "url": "https://github.com/maxwellito/vivus",
-      "description": "JavaScript library to make drawing animation on SVG.",
-      "category": "animations-motion",
-      "tags": [
-        "oss",
-        "animated"
-      ]
-    },
-    {
-      "name": "mojs/mojs",
-      "url": "https://github.com/mojs/mojs",
-      "description": "The motion graphics toolbelt for the web.",
-      "category": "animations-motion",
-      "tags": [
-        "oss",
-        "animated"
       ]
     },
     {
       "name": "Motion Brew",
       "url": "https://motion-brew.com/",
       "description": "100 free animated React components built with Motion and Tailwind.",
-      "category": "animations-motion",
+      "category": "animated-react-components",
       "tags": [
         "animated",
         "react",
@@ -1342,7 +1413,7 @@
       "name": "Motion-Primitives",
       "url": "https://motion-primitives.com/",
       "description": "Open-source React animated UI kit powered by Motion and Tailwind CSS.",
-      "category": "animations-motion",
+      "category": "animated-react-components",
       "tags": [
         "animated",
         "react",
@@ -1350,21 +1421,10 @@
       ]
     },
     {
-      "name": "motiondivision/motion",
-      "url": "https://github.com/motiondivision/motion",
-      "description": "A modern animation library for React and JavaScript.",
-      "category": "animations-motion",
-      "tags": [
-        "oss",
-        "animated",
-        "react"
-      ]
-    },
-    {
       "name": "OriginKit",
       "url": "https://www.originkit.dev/",
       "description": "Free animated component library for modern React and Tailwind websites.",
-      "category": "animations-motion",
+      "category": "animated-react-components",
       "tags": [
         "animated",
         "react",
@@ -1375,19 +1435,8 @@
       "name": "Planes",
       "url": "https://useplanes.com/components",
       "description": "Animated React components with clean motion choreography.",
-      "category": "animations-motion",
+      "category": "animated-react-components",
       "tags": [
-        "animated",
-        "react"
-      ]
-    },
-    {
-      "name": "pmndrs/react-spring",
-      "url": "https://github.com/pmndrs/react-spring",
-      "description": "A spring physics based React animation library.",
-      "category": "animations-motion",
-      "tags": [
-        "oss",
         "animated",
         "react"
       ]
@@ -1396,88 +1445,56 @@
       "name": "React Bits",
       "url": "https://reactbits.dev/c/micro",
       "description": "Open-source library of animated React components and micro-interactions.",
-      "category": "animations-motion",
+      "category": "animated-react-components",
       "tags": [
         "animated",
         "react"
-      ]
-    },
-    {
-      "name": "shadcn.io",
-      "url": "https://www.shadcn.io/background/fireflies",
-      "description": "Community shadcn/ui animated backgrounds, effects, and component blocks.",
-      "category": "animations-motion",
-      "tags": [
-        "animated",
-        "react",
-        "shadcn"
       ]
     },
     {
       "name": "Skecher UI",
       "url": "https://skecher-ui.com/docs",
       "description": "React motion components and interactive UI primitives.",
-      "category": "animations-motion",
+      "category": "animated-react-components",
       "tags": [
         "animated",
         "react"
-      ]
-    },
-    {
-      "name": "StewdioAI/blank-page",
-      "url": "https://github.com/StewdioAI/blank-page",
-      "description": "A repository for expand-motion.",
-      "category": "animations-motion",
-      "tags": [
-        "oss",
-        "animated"
-      ]
-    },
-    {
-      "name": "Svelte Bits",
-      "url": "https://sveltebits.xyz/",
-      "description": "Animated UI components and micro-interactions built natively for Svelte.",
-      "category": "animations-motion",
-      "tags": [
-        "animated"
       ]
     },
     {
       "name": "Transitions.dev",
       "url": "https://transitions.dev/",
       "description": "UI transitions and motion primitives built for AI agents and web apps.",
-      "category": "animations-motion",
+      "category": "animated-react-components",
       "tags": [
         "animated",
         "ai"
       ]
     },
     {
-      "name": "tsparticles/tsparticles",
-      "url": "https://github.com/tsparticles/tsparticles",
-      "description": "tsParticles - Easily create highly customizable JavaScript particles effects, confetti explosions and fireworks animations and use them as animated backgrounds for your website. Ready to use components available for React.js, Vue.js (2.x and 3.x), Angular, Svelte, jQuery, Preact, Inferno, Solid, Riot and Web Components.",
-      "category": "animations-motion",
+      "name": "Tweenly",
+      "url": "https://trytweenly.vercel.app/docs/components/shimmer-text",
+      "description": "Lightweight animated text and UI components for React.",
+      "category": "animated-react-components",
       "tags": [
-        "oss",
         "animated",
         "react"
       ]
     },
     {
-      "name": "Tweenly",
-      "url": "https://trytweenly.vercel.app/docs/components/shimmer-text",
-      "description": "Lightweight animated text and UI components for React.",
-      "category": "animations-motion",
+      "name": "90's Cursor Effects",
+      "url": "https://tholman.com/cursor-effects/",
+      "description": "Playful retro JavaScript cursor trails and pointer micro-effects.",
+      "category": "cursors-scroll-css",
       "tags": [
-        "animated",
-        "react"
+        "animated"
       ]
     },
     {
       "name": "Animated Gradient Background Generator",
       "url": "https://animated-gradient-background-generator.netlify.app/",
       "description": "Visual tool to generate smooth animated CSS gradient backgrounds.",
-      "category": "css-effects-loaders",
+      "category": "cursors-scroll-css",
       "tags": [
         "animated",
         "tailwind"
@@ -1487,9 +1504,19 @@
       "name": "argyleink/prop-for-that",
       "url": "https://github.com/argyleink/prop-for-that",
       "description": "what JS knows, now CSS knows.",
-      "category": "css-effects-loaders",
+      "category": "cursors-scroll-css",
       "tags": [
         "oss",
+        "animated",
+        "tailwind"
+      ]
+    },
+    {
+      "name": "CSS Button Animations (DEV)",
+      "url": "https://dev.to/webdeasy/top-20-css-buttons-animations-f41",
+      "description": "Collection of 75 animated pure CSS button patterns.",
+      "category": "cursors-scroll-css",
+      "tags": [
         "animated",
         "tailwind"
       ]
@@ -1498,7 +1525,7 @@
       "name": "CSS Cursors (Colorion)",
       "url": "https://csscursors.colorion.co/",
       "description": "39 copy-paste custom CSS cursor effects.",
-      "category": "css-effects-loaders",
+      "category": "cursors-scroll-css",
       "tags": [
         "animated",
         "tailwind"
@@ -1508,7 +1535,7 @@
       "name": "CSS Loaders",
       "url": "https://css-loaders.com/classic/",
       "description": "Hundreds of pure-CSS single-element loading spinners and indicators.",
-      "category": "css-effects-loaders",
+      "category": "cursors-scroll-css",
       "tags": [
         "animated",
         "tailwind"
@@ -1518,7 +1545,7 @@
       "name": "CSS Loaders (Colorion)",
       "url": "https://cssloaders.colorion.co/",
       "description": "99 pure-CSS copy-paste loading indicators.",
-      "category": "css-effects-loaders",
+      "category": "cursors-scroll-css",
       "tags": [
         "animated",
         "tailwind"
@@ -1528,7 +1555,7 @@
       "name": "CSS Scan Buttons",
       "url": "https://getcssscan.com/css-buttons-examples",
       "description": "92 copy-paste CSS button designs curated from top web apps.",
-      "category": "css-effects-loaders",
+      "category": "cursors-scroll-css",
       "tags": [
         "animated",
         "tailwind"
@@ -1538,7 +1565,7 @@
       "name": "CSS Text Animations (Prismic)",
       "url": "https://prismic.io/blog/css-text-animations",
       "description": "Curated showcase of 40 creative CSS text animation patterns.",
-      "category": "css-effects-loaders",
+      "category": "cursors-scroll-css",
       "tags": [
         "animated",
         "tailwind"
@@ -1548,9 +1575,20 @@
       "name": "CSS Toggles (Colorion)",
       "url": "https://toggles.colorion.co/",
       "description": "Pure-CSS switch and checkbox toggle snippets.",
-      "category": "css-effects-loaders",
+      "category": "cursors-scroll-css",
       "tags": [
         "animated",
+        "tailwind"
+      ]
+    },
+    {
+      "name": "Cursify",
+      "url": "https://cursify.ui-layouts.com/components/interactive-dots",
+      "description": "Interactive animated cursor components for React and Tailwind CSS.",
+      "category": "cursors-scroll-css",
+      "tags": [
+        "animated",
+        "react",
         "tailwind"
       ]
     },
@@ -1558,7 +1596,7 @@
       "name": "DevSnap",
       "url": "https://devsnap.me/",
       "description": "Curated collection of free CSS, JavaScript, and Three.js effects with demos.",
-      "category": "css-effects-loaders",
+      "category": "cursors-scroll-css",
       "tags": [
         "animated",
         "tailwind",
@@ -1566,10 +1604,20 @@
       ]
     },
     {
+      "name": "DhvanilPatel/swarm-cursors",
+      "url": "https://github.com/DhvanilPatel/swarm-cursors",
+      "description": "Open-source repository DhvanilPatel/swarm-cursors.",
+      "category": "cursors-scroll-css",
+      "tags": [
+        "oss",
+        "animated"
+      ]
+    },
+    {
       "name": "FreeFrontend",
       "url": "https://freefrontend.com/",
       "description": "Massive curated archive of CSS, JavaScript, GSAP, and Three.js UI examples.",
-      "category": "css-effects-loaders",
+      "category": "cursors-scroll-css",
       "tags": [
         "animated",
         "tailwind",
@@ -1580,7 +1628,7 @@
       "name": "Gradient Buttons (Colorion)",
       "url": "https://gradientbuttons.colorion.co/",
       "description": "Copy-paste gallery of vibrant CSS gradient button styles.",
-      "category": "css-effects-loaders",
+      "category": "cursors-scroll-css",
       "tags": [
         "animated",
         "tailwind"
@@ -1590,7 +1638,7 @@
       "name": "Kinetics (Colorion)",
       "url": "https://kinetics.colorion.co/",
       "description": "Spring-physics motion presets and animations for web interfaces.",
-      "category": "css-effects-loaders",
+      "category": "cursors-scroll-css",
       "tags": [
         "animated"
       ]
@@ -1599,7 +1647,7 @@
       "name": "Math Curve Loaders",
       "url": "https://paidax01.github.io/math-curve-loaders/",
       "description": "Mathematical curve-based animated loading indicators for web interfaces.",
-      "category": "css-effects-loaders",
+      "category": "cursors-scroll-css",
       "tags": [
         "animated"
       ]
@@ -1608,7 +1656,7 @@
       "name": "Pure CSS Animated Gradient (CodePen)",
       "url": "https://codepen.io/P1N2O/pen/pyBNzX",
       "description": "Lightweight pure CSS animated multi-color gradient background snippet.",
-      "category": "css-effects-loaders",
+      "category": "cursors-scroll-css",
       "tags": [
         "animated",
         "tailwind"
@@ -1618,7 +1666,7 @@
       "name": "Slider Revolution CSS Backgrounds",
       "url": "https://www.sliderrevolution.com/resources/css-animated-background/",
       "description": "Curated showcase of CSS animated background code examples.",
-      "category": "css-effects-loaders",
+      "category": "cursors-scroll-css",
       "tags": [
         "animated",
         "tailwind"
@@ -1628,7 +1676,7 @@
       "name": "Toggles.dev",
       "url": "https://toggles.dev/",
       "description": "Animated theme toggle switches for React, Svelte, and Vue.",
-      "category": "css-effects-loaders",
+      "category": "cursors-scroll-css",
       "tags": [
         "animated",
         "react"
@@ -1638,7 +1686,7 @@
       "name": "Uiverse",
       "url": "https://uiverse.io/",
       "description": "Community library of open-source CSS and Tailwind UI elements, buttons, and loaders.",
-      "category": "css-effects-loaders",
+      "category": "cursors-scroll-css",
       "tags": [
         "animated",
         "tailwind"
@@ -1648,7 +1696,7 @@
       "name": "WPDean CSS Backgrounds",
       "url": "https://wpdean.com/css-animated-background/",
       "description": "Collection of 47 CSS animated background snippets for web designers.",
-      "category": "css-effects-loaders",
+      "category": "cursors-scroll-css",
       "tags": [
         "animated",
         "tailwind"
@@ -1658,16 +1706,6 @@
       "name": "Alchemist0823/three.quarks",
       "url": "https://github.com/Alchemist0823/three.quarks",
       "description": "Three.quarks is a general purpose particle system / VFX engine for three.js.",
-      "category": "3d-webgl-shaders",
-      "tags": [
-        "oss",
-        "3d"
-      ]
-    },
-    {
-      "name": "dimforge/rapier",
-      "url": "https://github.com/dimforge/rapier",
-      "description": "2D and 3D physics engines focused on performance.",
       "category": "3d-webgl-shaders",
       "tags": [
         "oss",
@@ -1696,16 +1734,6 @@
       ]
     },
     {
-      "name": "liabru/matter-js",
-      "url": "https://github.com/liabru/matter-js",
-      "description": "a 2D rigid body physics engine for the web ▲● ■.",
-      "category": "3d-webgl-shaders",
-      "tags": [
-        "oss",
-        "3d"
-      ]
-    },
-    {
       "name": "MetalForge",
       "url": "https://metalforge.xyz/",
       "description": "Interactive shaders built for SwiftUI, React Native, and Web.",
@@ -1726,36 +1754,6 @@
       ]
     },
     {
-      "name": "paperjs/paper.js",
-      "url": "https://github.com/paperjs/paper.js",
-      "description": "The Swiss Army Knife of Vector Graphics Scripting – Scriptographer ported to JavaScript and the browser, using HTML5 Canvas. Created by @lehni & @puckey.",
-      "category": "3d-webgl-shaders",
-      "tags": [
-        "oss",
-        "3d"
-      ]
-    },
-    {
-      "name": "patch-gg/pixelfx",
-      "url": "https://github.com/patch-gg/pixelfx",
-      "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
-      "category": "3d-webgl-shaders",
-      "tags": [
-        "oss",
-        "3d"
-      ]
-    },
-    {
-      "name": "pixijs/pixijs",
-      "url": "https://github.com/pixijs/pixijs",
-      "description": "The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.",
-      "category": "3d-webgl-shaders",
-      "tags": [
-        "oss",
-        "3d"
-      ]
-    },
-    {
       "name": "pmndrs/react-postprocessing",
       "url": "https://github.com/pmndrs/react-postprocessing",
       "description": "Postprocessing for react-three-fiber.",
@@ -1764,16 +1762,6 @@
         "oss",
         "3d",
         "react"
-      ]
-    },
-    {
-      "name": "processing/p5.js",
-      "url": "https://github.com/processing/p5.js",
-      "description": "p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0? http://beta.p5js.org.",
-      "category": "3d-webgl-shaders",
-      "tags": [
-        "oss",
-        "3d"
       ]
     },
     {
@@ -1813,6 +1801,66 @@
       "tags": [
         "3d",
         "animated"
+      ]
+    },
+    {
+      "name": "dimforge/rapier",
+      "url": "https://github.com/dimforge/rapier",
+      "description": "2D and 3D physics engines focused on performance.",
+      "category": "canvas-physics-creative",
+      "tags": [
+        "oss",
+        "3d"
+      ]
+    },
+    {
+      "name": "liabru/matter-js",
+      "url": "https://github.com/liabru/matter-js",
+      "description": "a 2D rigid body physics engine for the web ▲● ■.",
+      "category": "canvas-physics-creative",
+      "tags": [
+        "oss",
+        "3d"
+      ]
+    },
+    {
+      "name": "paperjs/paper.js",
+      "url": "https://github.com/paperjs/paper.js",
+      "description": "The Swiss Army Knife of Vector Graphics Scripting – Scriptographer ported to JavaScript and the browser, using HTML5 Canvas. Created by @lehni & @puckey.",
+      "category": "canvas-physics-creative",
+      "tags": [
+        "oss",
+        "3d"
+      ]
+    },
+    {
+      "name": "patch-gg/pixelfx",
+      "url": "https://github.com/patch-gg/pixelfx",
+      "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
+      "category": "canvas-physics-creative",
+      "tags": [
+        "oss",
+        "3d"
+      ]
+    },
+    {
+      "name": "pixijs/pixijs",
+      "url": "https://github.com/pixijs/pixijs",
+      "description": "The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.",
+      "category": "canvas-physics-creative",
+      "tags": [
+        "oss",
+        "3d"
+      ]
+    },
+    {
+      "name": "processing/p5.js",
+      "url": "https://github.com/processing/p5.js",
+      "description": "p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 2.0? http://beta.p5js.org.",
+      "category": "canvas-physics-creative",
+      "tags": [
+        "oss",
+        "3d"
       ]
     },
     {
@@ -1970,6 +2018,15 @@
       ]
     },
     {
+      "name": "Font Awesome (cdnjs)",
+      "url": "https://cdnjs.com/libraries/font-awesome",
+      "description": "Classic icon library and CSS toolkit served over cdnjs.",
+      "category": "icons-svgs",
+      "tags": [
+        "tailwind"
+      ]
+    },
+    {
       "name": "Hugeicons",
       "url": "https://hugeicons.com/icons/stroke-rounded",
       "description": "Large library of stroke-rounded and duotone icons for UI and web apps.",
@@ -2060,28 +2117,28 @@
       "name": "Color Hunt",
       "url": "https://colorhunt.co/",
       "description": "Curated open collection of trendy color palettes for designers and developers.",
-      "category": "colors-gradients-fonts",
+      "category": "colors-gradients-typography",
       "tags": []
     },
     {
       "name": "ColorThemeStudio",
       "url": "https://colorthemestudio.vercel.app/",
       "description": "Interactive color theme generator and previewer for web interfaces.",
-      "category": "colors-gradients-fonts",
+      "category": "colors-gradients-typography",
       "tags": []
     },
     {
       "name": "Coolors",
       "url": "https://coolors.co/",
       "description": "Fast color palette, gradient, and contrast generator for UI design.",
-      "category": "colors-gradients-fonts",
+      "category": "colors-gradients-typography",
       "tags": []
     },
     {
       "name": "FeralUI Gradients",
       "url": "https://feralui.dev/gradients",
       "description": "Free mesh, grainy, and animated CSS gradient generator.",
-      "category": "colors-gradients-fonts",
+      "category": "colors-gradients-typography",
       "tags": [
         "tailwind",
         "animated"
@@ -2091,16 +2148,7 @@
       "name": "fffuel cccolor",
       "url": "https://www.fffuel.co/cccolor/",
       "description": "Interactive HEX, RGB, and HSL color picker and palette utility for CSS.",
-      "category": "colors-gradients-fonts",
-      "tags": [
-        "tailwind"
-      ]
-    },
-    {
-      "name": "Font Awesome (cdnjs)",
-      "url": "https://cdnjs.com/libraries/font-awesome",
-      "description": "Classic icon library and CSS toolkit served over cdnjs.",
-      "category": "colors-gradients-fonts",
+      "category": "colors-gradients-typography",
       "tags": [
         "tailwind"
       ]
@@ -2109,28 +2157,28 @@
       "name": "Fontshare",
       "url": "https://fontshare.com/",
       "description": "Free high-quality display and UI font service by Indian Type Foundry.",
-      "category": "colors-gradients-fonts",
+      "category": "colors-gradients-typography",
       "tags": []
     },
     {
       "name": "Fonttrio",
       "url": "https://www.fonttrio.xyz/",
       "description": "Curated font pairings and typography combinations for web design.",
-      "category": "colors-gradients-fonts",
+      "category": "colors-gradients-typography",
       "tags": []
     },
     {
       "name": "HTML Color Codes (Shades)",
       "url": "https://htmlcolorcodes.com/colors/shades-of-blue/",
       "description": "Reference charts and hex codes for web color shades.",
-      "category": "colors-gradients-fonts",
+      "category": "colors-gradients-typography",
       "tags": []
     },
     {
       "name": "Pattern Craft",
       "url": "https://patterncraft.fun/",
       "description": "Modern CSS background patterns, grids, and subtle gradient snippets.",
-      "category": "colors-gradients-fonts",
+      "category": "colors-gradients-typography",
       "tags": [
         "tailwind"
       ]
@@ -2139,7 +2187,7 @@
       "name": "Pryzm Gallery",
       "url": "https://pryzm.design/gallery",
       "description": "Curated gallery of modern mesh gradients and CSS/WebGL backgrounds.",
-      "category": "colors-gradients-fonts",
+      "category": "colors-gradients-typography",
       "tags": [
         "tailwind",
         "3d"
@@ -2149,7 +2197,7 @@
       "name": "uiGradients",
       "url": "https://uigradients.com/#SlightOceanView",
       "description": "Handpicked collection of multi-stop CSS background gradients.",
-      "category": "colors-gradients-fonts",
+      "category": "colors-gradients-typography",
       "tags": [
         "tailwind"
       ]
@@ -2158,7 +2206,7 @@
       "name": "WebGradients",
       "url": "https://webgradients.com/",
       "description": "Free collection of 180 linear CSS gradients with PNG and Sketch downloads.",
-      "category": "colors-gradients-fonts",
+      "category": "colors-gradients-typography",
       "tags": [
         "tailwind"
       ]
@@ -2285,14 +2333,14 @@
       "name": "Adobe Express Background Remover",
       "url": "https://www.adobe.com/express/feature/image/remove-background",
       "description": "Free browser tool to remove image backgrounds cleanly.",
-      "category": "design-tools-diagrams",
+      "category": "design-tools-kits",
       "tags": []
     },
     {
       "name": "ASCII Studio",
       "url": "https://tool.asciistudio.space/studio",
       "description": "Interactive web studio for generating ASCII art and animated text graphics.",
-      "category": "design-tools-diagrams",
+      "category": "design-tools-kits",
       "tags": [
         "animated"
       ]
@@ -2301,32 +2349,21 @@
       "name": "Canva",
       "url": "https://www.canva.com/",
       "description": "Browser-based graphic design tool for decks, social media, and quick mockups.",
-      "category": "design-tools-diagrams",
+      "category": "design-tools-kits",
       "tags": []
     },
     {
       "name": "CleanMock",
       "url": "https://cleanmock.com/",
       "description": "Create clean browser and device mockups from screenshots in seconds.",
-      "category": "design-tools-diagrams",
+      "category": "design-tools-kits",
       "tags": []
-    },
-    {
-      "name": "DayuanJiang/next-ai-draw-io",
-      "url": "https://github.com/DayuanJiang/next-ai-draw-io",
-      "description": "A next.js web application that integrates AI capabilities with draw.io diagrams. This app allows you to create, modify, and enhance diagrams through natural language commands and AI-assisted visualization.",
-      "category": "design-tools-diagrams",
-      "tags": [
-        "oss",
-        "react",
-        "ai"
-      ]
     },
     {
       "name": "Envato Elements",
       "url": "https://elements.envato.com/",
       "description": "Creative asset library for templates, motion graphics, icons, and fonts.",
-      "category": "design-tools-diagrams",
+      "category": "design-tools-kits",
       "tags": [
         "animated"
       ]
@@ -2335,7 +2372,7 @@
       "name": "Ezgif",
       "url": "https://ezgif.com/",
       "description": "Fast online animated GIF, WebP, and video-to-GIF editor.",
-      "category": "design-tools-diagrams",
+      "category": "design-tools-kits",
       "tags": [
         "animated"
       ]
@@ -2344,7 +2381,7 @@
       "name": "FlipaClip",
       "url": "https://flipaclip.com/",
       "description": "2D frame-by-frame animation studio for storyboards and motion sketches.",
-      "category": "design-tools-diagrams",
+      "category": "design-tools-kits",
       "tags": [
         "animated"
       ]
@@ -2353,88 +2390,63 @@
       "name": "Freebiesbug",
       "url": "https://freebiesbug.com/psd-freebies/ui-kits/",
       "description": "Curated collection of free PSD, Figma, and Sketch UI kits and web resources.",
-      "category": "design-tools-diagrams",
+      "category": "design-tools-kits",
       "tags": []
     },
     {
       "name": "Get Waves",
       "url": "https://getwaves.io/",
       "description": "Simple SVG wave generator for modern section dividers and hero backgrounds.",
-      "category": "design-tools-diagrams",
+      "category": "design-tools-kits",
       "tags": []
     },
     {
       "name": "iLoveIMG Background Remover",
       "url": "https://www.iloveimg.com/remove-background",
       "description": "Quick online image background removal utility.",
-      "category": "design-tools-diagrams",
+      "category": "design-tools-kits",
       "tags": []
     },
     {
       "name": "Inspeck",
       "url": "https://www.inspeck.in/",
       "description": "Web page measurement, spacing, and visual inspection utility.",
-      "category": "design-tools-diagrams",
+      "category": "design-tools-kits",
       "tags": []
-    },
-    {
-      "name": "kevintngo/statechart-art",
-      "url": "https://github.com/kevintngo/statechart-art",
-      "description": "Four statecharts about running a boba shop, drawn by hand in code.",
-      "category": "design-tools-diagrams",
-      "tags": [
-        "oss"
-      ]
     },
     {
       "name": "Kitbitz",
       "url": "https://kitbitz.art/",
       "description": "2,000+ free hand-drawn vector illustrations for websites and apps.",
-      "category": "design-tools-diagrams",
+      "category": "design-tools-kits",
       "tags": []
-    },
-    {
-      "name": "Mermaid Live Editor",
-      "url": "https://mermaid.live/",
-      "description": "Real-time online editor for flowcharts, sequence diagrams, and ERDs.",
-      "category": "design-tools-diagrams",
-      "tags": []
-    },
-    {
-      "name": "Napkin AI",
-      "url": "https://www.napkin.ai/",
-      "description": "Generate editable diagrams, charts, and explanatory visuals from text.",
-      "category": "design-tools-diagrams",
-      "tags": [
-        "ai"
-      ]
     },
     {
       "name": "Penpot",
       "url": "https://penpot.app/",
       "description": "Open-source collaborative vector design and prototyping platform (Figma alternative).",
-      "category": "design-tools-diagrams",
+      "category": "design-tools-kits",
       "tags": []
     },
     {
       "name": "Photopea",
       "url": "https://www.photopea.com/",
       "description": "Full-featured browser photo and PSD/Sketch/XD editor.",
-      "category": "design-tools-diagrams",
+      "category": "design-tools-kits",
       "tags": []
     },
     {
       "name": "Sketch App Sources",
       "url": "https://www.sketchappsources.com/all-free-sources.html",
       "description": "Free Sketch UI kits, icons, wireframes, and interface templates.",
-      "category": "design-tools-diagrams",
+      "category": "design-tools-kits",
       "tags": []
     },
     {
       "name": "storytold/figcraft",
       "url": "https://github.com/storytold/figcraft",
       "description": "FigCraft: interface design and prototyping; an open-source, clean-room reimplementation of collaborative design workflows in pure Rust.",
-      "category": "design-tools-diagrams",
+      "category": "design-tools-kits",
       "tags": [
         "oss"
       ]
@@ -2443,7 +2455,7 @@
       "name": "thedaviddias/Front-End-Checklist",
       "url": "https://github.com/thedaviddias/Front-End-Checklist",
       "description": "The essential modern web development and performance checklist for humans and AI agents.",
-      "category": "design-tools-diagrams",
+      "category": "design-tools-kits",
       "tags": [
         "tailwind",
         "oss"
@@ -2453,46 +2465,51 @@
       "name": "UI Store Design",
       "url": "https://www.uistore.design/categories/wireframes/page/2/",
       "description": "Free handpicked UI kits, wireframes, and design assets for web and mobile.",
-      "category": "design-tools-diagrams",
+      "category": "design-tools-kits",
       "tags": []
     },
     {
       "name": "UI8",
       "url": "https://ui8.net/",
       "description": "Curated marketplace of UI kits, wireframes, 3D assets, and icon packs.",
-      "category": "design-tools-diagrams",
+      "category": "design-tools-kits",
       "tags": [
         "3d"
       ]
     },
     {
-      "name": "3D Web Experience (Antigravity)",
-      "url": "https://lobehub.com/skills/sickn33-antigravity-awesome-skills-3d-web-experience",
-      "description": "Antigravity agent skill covering 3D web scenes, shaders, and interactive WebGL UX.",
-      "category": "ui-design-skills",
-      "tags": [
-        "3d",
-        "skill"
-      ]
-    },
-    {
-      "name": "3D Web Experience (davila7)",
-      "url": "https://lobehub.com/skills/davila7-claude-code-templates-3d-web-experience",
-      "description": "Agent skill for crafting interactive 3D web experiences with Three.js and WebGL.",
-      "category": "ui-design-skills",
-      "tags": [
-        "3d",
-        "skill"
-      ]
-    },
-    {
-      "name": "Agents365-ai/drawio-skill",
-      "url": "https://github.com/Agents365-ai/drawio-skill",
-      "description": "Generate draw.io diagrams from natural language — 6 presets, vision self-check + up to 5-round refinement, codebase-to-diagram, 10,000+ official shapes & 321 AI/LLM brand logos. Exports PNG/SVG/PDF/JPG.",
-      "category": "ui-design-skills",
+      "name": "DayuanJiang/next-ai-draw-io",
+      "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+      "description": "A next.js web application that integrates AI capabilities with draw.io diagrams. This app allows you to create, modify, and enhance diagrams through natural language commands and AI-assisted visualization.",
+      "category": "diagram-tools",
       "tags": [
         "oss",
-        "skill",
+        "react",
+        "ai"
+      ]
+    },
+    {
+      "name": "kevintngo/statechart-art",
+      "url": "https://github.com/kevintngo/statechart-art",
+      "description": "Four statecharts about running a boba shop, drawn by hand in code.",
+      "category": "diagram-tools",
+      "tags": [
+        "oss"
+      ]
+    },
+    {
+      "name": "Mermaid Live Editor",
+      "url": "https://mermaid.live/",
+      "description": "Real-time online editor for flowcharts, sequence diagrams, and ERDs.",
+      "category": "diagram-tools",
+      "tags": []
+    },
+    {
+      "name": "Napkin AI",
+      "url": "https://www.napkin.ai/",
+      "description": "Generate editable diagrams, charts, and explanatory visuals from text.",
+      "category": "diagram-tools",
+      "tags": [
         "ai"
       ]
     },
@@ -2500,36 +2517,17 @@
       "name": "AI Elements UI Skill",
       "url": "https://mcpmarket.com/tools/skills/ai-elements-ui-components-1",
       "description": "Claude Code skill for building interfaces with AI Elements components.",
-      "category": "ui-design-skills",
+      "category": "skills-frontend-ui",
       "tags": [
         "skill",
         "ai"
-      ]
-    },
-    {
-      "name": "Anatomy Reveal (TypingMind)",
-      "url": "https://www.typingmind.com/skills/annnguyentt-anatomy-reveal",
-      "description": "Cross-LLM skill for interactive visual anatomy reveal diagrams.",
-      "category": "ui-design-skills",
-      "tags": [
-        "skill",
-        "ai"
-      ]
-    },
-    {
-      "name": "Anatomy Skill",
-      "url": "https://skills.wheresryan.sh/anatomy",
-      "description": "Claude Code skill for generating interactive UI/system anatomy breakdowns.",
-      "category": "ui-design-skills",
-      "tags": [
-        "skill"
       ]
     },
     {
       "name": "anthropics/skills (frontend-design)",
       "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
       "description": "Anthropic's official skill for building distinctive, production-grade web interfaces without generic AI aesthetics.",
-      "category": "ui-design-skills",
+      "category": "skills-frontend-ui",
       "tags": [
         "ai",
         "skill",
@@ -2540,28 +2538,17 @@
       "name": "ask-sonner (emilkowalski/skills)",
       "url": "https://www.skills.sh/emilkowalski/skills/ask-sonner",
       "description": "Installable agent skill `ask-sonner` from `emilkowalski/skills` on skills.sh.",
-      "category": "ui-design-skills",
+      "category": "skills-frontend-ui",
       "tags": [
         "skill",
         "ai"
       ]
     },
     {
-      "name": "cathrynlavery/diagram-design",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "category": "ui-design-skills",
-      "tags": [
-        "oss",
-        "skill",
-        "animated"
-      ]
-    },
-    {
       "name": "Design System (Everything Claude Code)",
       "url": "https://lobehub.com/skills/affaan-m-everything-claude-code-design-system",
       "description": "Agent skill for defining consistent design tokens, components, and spacing scales.",
-      "category": "ui-design-skills",
+      "category": "skills-frontend-ui",
       "tags": [
         "tailwind",
         "skill"
@@ -2571,7 +2558,7 @@
       "name": "Frontend Design (Everything Claude Code)",
       "url": "https://lobehub.com/skills/affaan-m-everything-claude-code-frontend-design",
       "description": "Comprehensive frontend UI design skill for Claude Code and coding agents.",
-      "category": "ui-design-skills",
+      "category": "skills-frontend-ui",
       "tags": [
         "ai",
         "skill"
@@ -2581,7 +2568,7 @@
       "name": "Frontend Design Direction (ECC)",
       "url": "https://lobehub.com/skills/affaan-m-ecc-frontend-design-direction",
       "description": "Agent skill guiding cohesive visual direction, typography, and layout hierarchy.",
-      "category": "ui-design-skills",
+      "category": "skills-frontend-ui",
       "tags": [
         "ai",
         "skill"
@@ -2591,7 +2578,7 @@
       "name": "Frontend Responsive Design Skill",
       "url": "https://mcpmarket.com/tools/skills/frontend-responsive-design",
       "description": "Claude Code skill enforcing responsive layout and breakpoint practices.",
-      "category": "ui-design-skills",
+      "category": "skills-frontend-ui",
       "tags": [
         "skill"
       ]
@@ -2600,130 +2587,27 @@
       "name": "Frontend Slides (ECC)",
       "url": "https://lobehub.com/skills/affaan-m-ecc-frontend-slides",
       "description": "Agent skill for building interactive, animation-rich HTML slide decks.",
-      "category": "ui-design-skills",
+      "category": "skills-frontend-ui",
       "tags": [
         "animated",
         "skill"
-      ]
-    },
-    {
-      "name": "GSAP Core (LobeHub)",
-      "url": "https://lobehub.com/skills/greensock-gsap-skills-gsap-core",
-      "description": "Official GSAP agent skill for tweens, eases, and core animation fundamentals.",
-      "category": "ui-design-skills",
-      "tags": [
-        "animated",
-        "skill"
-      ]
-    },
-    {
-      "name": "GSAP Framework (LobeHub)",
-      "url": "https://lobehub.com/skills/greensock-gsap-skills-gsap-framework",
-      "description": "Official GSAP agent skill for integrating GSAP cleanly across frontend frameworks.",
-      "category": "ui-design-skills",
-      "tags": [
-        "animated",
-        "skill"
-      ]
-    },
-    {
-      "name": "GSAP Performance (LobeHub)",
-      "url": "https://lobehub.com/skills/greensock-gsap-skills-gsap-performance",
-      "description": "Official GSAP agent skill for 60fps GPU-accelerated animations and avoiding layout thrash.",
-      "category": "ui-design-skills",
-      "tags": [
-        "animated",
-        "skill"
-      ]
-    },
-    {
-      "name": "GSAP Plugins (LobeHub)",
-      "url": "https://lobehub.com/skills/greensock-gsap-skills-gsap-plugins",
-      "description": "Official GSAP agent skill covering Flip, MorphSVG, SplitText, and motion plugins.",
-      "category": "ui-design-skills",
-      "tags": [
-        "animated",
-        "skill"
-      ]
-    },
-    {
-      "name": "GSAP React (LobeHub)",
-      "url": "https://lobehub.com/skills/greensock-gsap-skills-gsap-react",
-      "description": "Official GSAP agent skill for safe React integration using useGSAP.",
-      "category": "ui-design-skills",
-      "tags": [
-        "react",
-        "animated",
-        "skill"
-      ]
-    },
-    {
-      "name": "GSAP ScrollTrigger (LobeHub)",
-      "url": "https://lobehub.com/skills/greensock-gsap-skills-gsap-scrolltrigger",
-      "description": "Official GSAP agent skill for scroll-linked pinning, scrubbing, and triggers.",
-      "category": "ui-design-skills",
-      "tags": [
-        "animated",
-        "skill"
-      ]
-    },
-    {
-      "name": "GSAP Timeline (LobeHub)",
-      "url": "https://lobehub.com/skills/greensock-gsap-skills-gsap-timeline",
-      "description": "Official GSAP agent skill for sequencing and orchestrating complex timelines.",
-      "category": "ui-design-skills",
-      "tags": [
-        "animated",
-        "skill"
-      ]
-    },
-    {
-      "name": "GSAP Utils (LobeHub)",
-      "url": "https://lobehub.com/skills/greensock-gsap-skills-gsap-utils",
-      "description": "Official GSAP agent skill for utility helpers (clamp, mapRange, selector, wrap).",
-      "category": "ui-design-skills",
-      "tags": [
-        "animated",
-        "skill"
-      ]
-    },
-    {
-      "name": "Hairline Skills",
-      "url": "https://hairline.lucasmarkes.com/skills",
-      "description": "Agent skills for generating interactive isometric pointer-reactive SVG figures.",
-      "category": "ui-design-skills",
-      "tags": [
-        "skill",
-        "react",
-        "ai"
       ]
     },
     {
       "name": "ImageGen Frontend Web (Taste Skill)",
       "url": "https://lobehub.com/skills/leonxlnx-taste-skill-imagegen-frontend-web",
       "description": "Art-directed frontend image generation and visual integration skill for coding agents.",
-      "category": "ui-design-skills",
+      "category": "skills-frontend-ui",
       "tags": [
         "ai",
         "skill"
       ]
     },
     {
-      "name": "kubai087/kubai-icons",
-      "url": "https://github.com/kubai087/kubai-icons",
-      "description": "A Claude skill that draws dynamic icons in one consistent style, with hover motion or as static SVG.",
-      "category": "ui-design-skills",
-      "tags": [
-        "oss",
-        "skill",
-        "animated"
-      ]
-    },
-    {
       "name": "leonxlnx/taste-skill",
       "url": "https://github.com/leonxlnx/taste-skill",
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages.",
-      "category": "ui-design-skills",
+      "category": "skills-frontend-ui",
       "tags": [
         "oss",
         "skill",
@@ -2731,21 +2615,10 @@
       ]
     },
     {
-      "name": "motiondivision/ai-kit",
-      "url": "https://github.com/motiondivision/ai-kit",
-      "description": "A Cursor plugin for Motion.",
-      "category": "ui-design-skills",
-      "tags": [
-        "oss",
-        "skill",
-        "animated"
-      ]
-    },
-    {
       "name": "Next.js Turbopack (Everything Claude Code)",
       "url": "https://lobehub.com/skills/affaan-m-everything-claude-code-nextjs-turbopack",
       "description": "Agent skill for Next.js App Router and Turbopack build and dev optimization.",
-      "category": "ui-design-skills",
+      "category": "skills-frontend-ui",
       "tags": [
         "react",
         "skill"
@@ -2755,7 +2628,7 @@
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "category": "ui-design-skills",
+      "category": "skills-frontend-ui",
       "tags": [
         "oss",
         "skill",
@@ -2766,7 +2639,7 @@
       "name": "nexu-io/html-anything",
       "url": "https://github.com/nexu-io/html-anything",
       "description": "The agentic HTML editor — your local AI agent writes the HTML, you ship it. 🚀 75 Skills × 9 Surfaces (magazine · deck · poster · XHS / tweet · prototype · data report · Hyperframes) 🛡️ Sandboxed preview · 📤 1-click to WeChat / X / Zhihu / HTML / PNG 🔑 Zero API key — Claude Code / Cursor / Codex / Gemini / Copilot / OpenCode / Qwen / Aider.",
-      "category": "ui-design-skills",
+      "category": "skills-frontend-ui",
       "tags": [
         "oss",
         "skill",
@@ -2778,7 +2651,7 @@
       "name": "pbakaus/impeccable",
       "url": "https://github.com/pbakaus/impeccable",
       "description": "The design language that makes your AI harness better at design.",
-      "category": "ui-design-skills",
+      "category": "skills-frontend-ui",
       "tags": [
         "oss",
         "skill",
@@ -2789,7 +2662,7 @@
       "name": "pick-ui-library (emilkowalski/skills)",
       "url": "https://www.skills.sh/emilkowalski/skills/pick-ui-library",
       "description": "Installable agent skill `pick-ui-library` from `emilkowalski/skills` on skills.sh.",
-      "category": "ui-design-skills",
+      "category": "skills-frontend-ui",
       "tags": [
         "skill",
         "ai"
@@ -2799,7 +2672,7 @@
       "name": "plannotator/effective-html",
       "url": "https://github.com/plannotator/effective-html",
       "description": "Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams.",
-      "category": "ui-design-skills",
+      "category": "skills-frontend-ui",
       "tags": [
         "oss",
         "skill",
@@ -2810,7 +2683,7 @@
       "name": "React State Management (wshobson)",
       "url": "https://lobehub.com/skills/wshobson-agents-react-state-management",
       "description": "Agent skill covering idiomatic React state patterns, stores, and server-state architecture.",
-      "category": "ui-design-skills",
+      "category": "skills-frontend-ui",
       "tags": [
         "react",
         "skill"
@@ -2820,17 +2693,161 @@
       "name": "Responsive Design (wshobson)",
       "url": "https://lobehub.com/skills/wshobson-agents-responsive-design",
       "description": "Agent skill for mobile-first responsive layouts, fluid typography, and container queries.",
-      "category": "ui-design-skills",
+      "category": "skills-frontend-ui",
       "tags": [
         "tailwind",
         "skill"
       ]
     },
     {
+      "name": "Tailwind Patterns (Resume Matcher)",
+      "url": "https://lobehub.com/skills/srbhr-resume-matcher-tailwind-patterns",
+      "description": "Agent skill documenting clean, reusable Tailwind CSS layout and styling patterns.",
+      "category": "skills-frontend-ui",
+      "tags": [
+        "tailwind",
+        "skill"
+      ]
+    },
+    {
+      "name": "UI Skills",
+      "url": "https://www.ui-skills.com/",
+      "description": "Opinionated design-engineering skills that improve AI-generated interfaces.",
+      "category": "skills-frontend-ui",
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "name": "voltagent/awesome-design-md",
+      "url": "https://github.com/voltagent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "category": "skills-frontend-ui",
+      "tags": [
+        "oss",
+        "skill",
+        "ai"
+      ]
+    },
+    {
+      "name": "GSAP Core (LobeHub)",
+      "url": "https://lobehub.com/skills/greensock-gsap-skills-gsap-core",
+      "description": "Official GSAP agent skill for tweens, eases, and core animation fundamentals.",
+      "category": "skills-gsap-motion",
+      "tags": [
+        "animated",
+        "skill"
+      ]
+    },
+    {
+      "name": "GSAP Framework (LobeHub)",
+      "url": "https://lobehub.com/skills/greensock-gsap-skills-gsap-framework",
+      "description": "Official GSAP agent skill for integrating GSAP cleanly across frontend frameworks.",
+      "category": "skills-gsap-motion",
+      "tags": [
+        "animated",
+        "skill"
+      ]
+    },
+    {
+      "name": "GSAP Performance (LobeHub)",
+      "url": "https://lobehub.com/skills/greensock-gsap-skills-gsap-performance",
+      "description": "Official GSAP agent skill for 60fps GPU-accelerated animations and avoiding layout thrash.",
+      "category": "skills-gsap-motion",
+      "tags": [
+        "animated",
+        "skill"
+      ]
+    },
+    {
+      "name": "GSAP Plugins (LobeHub)",
+      "url": "https://lobehub.com/skills/greensock-gsap-skills-gsap-plugins",
+      "description": "Official GSAP agent skill covering Flip, MorphSVG, SplitText, and motion plugins.",
+      "category": "skills-gsap-motion",
+      "tags": [
+        "animated",
+        "skill"
+      ]
+    },
+    {
+      "name": "GSAP React (LobeHub)",
+      "url": "https://lobehub.com/skills/greensock-gsap-skills-gsap-react",
+      "description": "Official GSAP agent skill for safe React integration using useGSAP.",
+      "category": "skills-gsap-motion",
+      "tags": [
+        "react",
+        "animated",
+        "skill"
+      ]
+    },
+    {
+      "name": "GSAP ScrollTrigger (LobeHub)",
+      "url": "https://lobehub.com/skills/greensock-gsap-skills-gsap-scrolltrigger",
+      "description": "Official GSAP agent skill for scroll-linked pinning, scrubbing, and triggers.",
+      "category": "skills-gsap-motion",
+      "tags": [
+        "animated",
+        "skill"
+      ]
+    },
+    {
+      "name": "GSAP Timeline (LobeHub)",
+      "url": "https://lobehub.com/skills/greensock-gsap-skills-gsap-timeline",
+      "description": "Official GSAP agent skill for sequencing and orchestrating complex timelines.",
+      "category": "skills-gsap-motion",
+      "tags": [
+        "animated",
+        "skill"
+      ]
+    },
+    {
+      "name": "GSAP Utils (LobeHub)",
+      "url": "https://lobehub.com/skills/greensock-gsap-skills-gsap-utils",
+      "description": "Official GSAP agent skill for utility helpers (clamp, mapRange, selector, wrap).",
+      "category": "skills-gsap-motion",
+      "tags": [
+        "animated",
+        "skill"
+      ]
+    },
+    {
+      "name": "Hairline Skills",
+      "url": "https://hairline.lucasmarkes.com/skills",
+      "description": "Agent skills for generating interactive isometric pointer-reactive SVG figures.",
+      "category": "skills-gsap-motion",
+      "tags": [
+        "skill",
+        "react",
+        "ai"
+      ]
+    },
+    {
+      "name": "kubai087/kubai-icons",
+      "url": "https://github.com/kubai087/kubai-icons",
+      "description": "A Claude skill that draws dynamic icons in one consistent style, with hover motion or as static SVG.",
+      "category": "skills-gsap-motion",
+      "tags": [
+        "oss",
+        "skill",
+        "animated"
+      ]
+    },
+    {
+      "name": "motiondivision/ai-kit",
+      "url": "https://github.com/motiondivision/ai-kit",
+      "description": "A Cursor plugin for Motion.",
+      "category": "skills-gsap-motion",
+      "tags": [
+        "oss",
+        "skill",
+        "animated"
+      ]
+    },
+    {
       "name": "Scroll Experience (Antigravity)",
       "url": "https://lobehub.com/skills/sickn33-antigravity-awesome-skills-scroll-experience",
       "description": "Antigravity skill for high-craft scroll-triggered web interactions and motion.",
-      "category": "ui-design-skills",
+      "category": "skills-gsap-motion",
       "tags": [
         "animated",
         "skill"
@@ -2840,38 +2857,37 @@
       "name": "Scroll Experience (davila7)",
       "url": "https://lobehub.com/skills/davila7-claude-code-templates-scroll-experience",
       "description": "Agent skill for smooth scroll choreography, parallax, and scroll-driven animations.",
-      "category": "ui-design-skills",
+      "category": "skills-gsap-motion",
       "tags": [
         "animated",
         "skill"
       ]
     },
     {
-      "name": "Spline 3D Integration (LobeHub)",
-      "url": "https://lobehub.com/skills/techwavedev-agi-agent-kit-spline-3d-integration",
-      "description": "Agent skill for integrating interactive Spline 3D scenes into web apps.",
-      "category": "ui-design-skills",
+      "name": "3D Web Experience (Antigravity)",
+      "url": "https://lobehub.com/skills/sickn33-antigravity-awesome-skills-3d-web-experience",
+      "description": "Antigravity agent skill covering 3D web scenes, shaders, and interactive WebGL UX.",
+      "category": "skills-3d-diagrams",
       "tags": [
-        "skill",
-        "ai",
-        "3d"
-      ]
-    },
-    {
-      "name": "Tailwind Patterns (Resume Matcher)",
-      "url": "https://lobehub.com/skills/srbhr-resume-matcher-tailwind-patterns",
-      "description": "Agent skill documenting clean, reusable Tailwind CSS layout and styling patterns.",
-      "category": "ui-design-skills",
-      "tags": [
-        "tailwind",
+        "3d",
         "skill"
       ]
     },
     {
-      "name": "tt-a1i/archify",
-      "url": "https://github.com/tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more.",
-      "category": "ui-design-skills",
+      "name": "3D Web Experience (davila7)",
+      "url": "https://lobehub.com/skills/davila7-claude-code-templates-3d-web-experience",
+      "description": "Agent skill for crafting interactive 3D web experiences with Three.js and WebGL.",
+      "category": "skills-3d-diagrams",
+      "tags": [
+        "3d",
+        "skill"
+      ]
+    },
+    {
+      "name": "Agents365-ai/drawio-skill",
+      "url": "https://github.com/Agents365-ai/drawio-skill",
+      "description": "Generate draw.io diagrams from natural language — 6 presets, vision self-check + up to 5-round refinement, codebase-to-diagram, 10,000+ official shapes & 321 AI/LLM brand logos. Exports PNG/SVG/PDF/JPG.",
+      "category": "skills-3d-diagrams",
       "tags": [
         "oss",
         "skill",
@@ -2879,19 +2895,51 @@
       ]
     },
     {
-      "name": "UI Skills",
-      "url": "https://www.ui-skills.com/",
-      "description": "Opinionated design-engineering skills that improve AI-generated interfaces.",
-      "category": "ui-design-skills",
+      "name": "Anatomy Reveal (TypingMind)",
+      "url": "https://www.typingmind.com/skills/annnguyentt-anatomy-reveal",
+      "description": "Cross-LLM skill for interactive visual anatomy reveal diagrams.",
+      "category": "skills-3d-diagrams",
+      "tags": [
+        "skill",
+        "ai"
+      ]
+    },
+    {
+      "name": "Anatomy Skill",
+      "url": "https://skills.wheresryan.sh/anatomy",
+      "description": "Claude Code skill for generating interactive UI/system anatomy breakdowns.",
+      "category": "skills-3d-diagrams",
       "tags": [
         "skill"
       ]
     },
     {
-      "name": "voltagent/awesome-design-md",
-      "url": "https://github.com/voltagent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "category": "ui-design-skills",
+      "name": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "category": "skills-3d-diagrams",
+      "tags": [
+        "oss",
+        "skill",
+        "animated"
+      ]
+    },
+    {
+      "name": "Spline 3D Integration (LobeHub)",
+      "url": "https://lobehub.com/skills/techwavedev-agi-agent-kit-spline-3d-integration",
+      "description": "Agent skill for integrating interactive Spline 3D scenes into web apps.",
+      "category": "skills-3d-diagrams",
+      "tags": [
+        "skill",
+        "ai",
+        "3d"
+      ]
+    },
+    {
+      "name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more.",
+      "category": "skills-3d-diagrams",
       "tags": [
         "oss",
         "skill",
