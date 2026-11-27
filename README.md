@@ -21,7 +21,7 @@
   <p align="center">
     A curated, opinionated collection of modern React, Tailwind, shadcn/ui, AI-native UI, animation, 3D, Flutter, and design-engineering resources.
     <br />
-    <strong>263 curated resources across 11 categories</strong>
+    <strong>286 curated resources across 11 categories</strong>
     <br />
     <a href="https://github.com/aswin402/awesome-ui/blob/main/docs/ARCHITECTURE.md"><strong>Explore the docs »</strong></a>
     <br />
@@ -59,8 +59,8 @@
         <li><a href="#icons-svgs">💠 Icons & SVG Libraries (14)</a></li>
         <li><a href="#colors-gradients-fonts">🌈 Colors, Gradients & Fonts (13)</a></li>
         <li><a href="#design-inspiration">👀 Design Inspiration & Galleries (16)</a></li>
-        <li><a href="#design-tools-diagrams">🛠️ Design Tools, Kits & Diagrams (22)</a></li>
-        <li><a href="#ui-design-skills">🧩 UI & Design Agent Skills (20)</a></li>
+        <li><a href="#design-tools-diagrams">🛠️ Design Tools, Kits & Diagrams (23)</a></li>
+        <li><a href="#ui-design-skills">🧩 UI & Design Agent Skills (42)</a></li>
       </ul>
     </li>
     <li>
@@ -447,6 +447,7 @@ _Prototyping tools, UI kits, mockups, diagram editors, and image utilities._
 - [**Photopea**](https://www.photopea.com/) — Full-featured browser photo and PSD/Sketch/XD editor.
 - [**Sketch App Sources**](https://www.sketchappsources.com/all-free-sources.html) — Free Sketch UI kits, icons, wireframes, and interface templates.
 - [**storytold/figcraft**](https://github.com/storytold/figcraft) 📦 — FigCraft: interface design and prototyping; an open-source, clean-room reimplementation of collaborative design workflows in pure Rust.
+- [**thedaviddias/Front-End-Checklist**](https://github.com/thedaviddias/Front-End-Checklist) 🎨 📦 — The essential modern web development and performance checklist for humans and AI agents.
 - [**UI Store Design**](https://www.uistore.design/categories/wireframes/page/2/) — Free handpicked UI kits, wireframes, and design assets for web and mobile.
 - [**UI8**](https://ui8.net/) 🧊 — Curated marketplace of UI kits, wireframes, 3D assets, and icon packs.
 
@@ -457,23 +458,45 @@ _Prototyping tools, UI kits, mockups, diagram editors, and image utilities._
 
 _Installable agent skills and design guides that elevate AI-generated UI quality._
 
+- [**3D Web Experience (Antigravity)**](https://lobehub.com/skills/sickn33-antigravity-awesome-skills-3d-web-experience) 🧊 🧩 — Antigravity agent skill covering 3D web scenes, shaders, and interactive WebGL UX.
+- [**3D Web Experience (davila7)**](https://lobehub.com/skills/davila7-claude-code-templates-3d-web-experience) 🧊 🧩 — Agent skill for crafting interactive 3D web experiences with Three.js and WebGL.
 - [**Agents365-ai/drawio-skill**](https://github.com/Agents365-ai/drawio-skill) 🤖 🧩 📦 — Generate draw.io diagrams from natural language — 6 presets, vision self-check + up to 5-round refinement, codebase-to-diagram, 10,000+ official shapes & 321 AI/LLM brand logos. Exports PNG/SVG/PDF/JPG.
 - [**AI Elements UI Skill**](https://mcpmarket.com/tools/skills/ai-elements-ui-components-1) 🤖 🧩 — Claude Code skill for building interfaces with AI Elements components.
 - [**Anatomy Reveal (TypingMind)**](https://www.typingmind.com/skills/annnguyentt-anatomy-reveal) 🤖 🧩 — Cross-LLM skill for interactive visual anatomy reveal diagrams.
 - [**Anatomy Skill**](https://skills.wheresryan.sh/anatomy) 🧩 — Claude Code skill for generating interactive UI/system anatomy breakdowns.
+- [**anthropics/skills (frontend-design)**](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) 🤖 🧩 📦 — Anthropic's official skill for building distinctive, production-grade web interfaces without generic AI aesthetics.
 - [**ask-sonner (emilkowalski/skills)**](https://www.skills.sh/emilkowalski/skills/ask-sonner) 🤖 🧩 — Installable agent skill `ask-sonner` from `emilkowalski/skills` on skills.sh.
 - [**cathrynlavery/diagram-design**](https://github.com/cathrynlavery/diagram-design) 🎞️ 🧩 📦 — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+- [**Design System (Everything Claude Code)**](https://lobehub.com/skills/affaan-m-everything-claude-code-design-system) 🎨 🧩 — Agent skill for defining consistent design tokens, components, and spacing scales.
+- [**Frontend Design (Everything Claude Code)**](https://lobehub.com/skills/affaan-m-everything-claude-code-frontend-design) 🤖 🧩 — Comprehensive frontend UI design skill for Claude Code and coding agents.
+- [**Frontend Design Direction (ECC)**](https://lobehub.com/skills/affaan-m-ecc-frontend-design-direction) 🤖 🧩 — Agent skill guiding cohesive visual direction, typography, and layout hierarchy.
 - [**Frontend Responsive Design Skill**](https://mcpmarket.com/tools/skills/frontend-responsive-design) 🧩 — Claude Code skill enforcing responsive layout and breakpoint practices.
+- [**Frontend Slides (ECC)**](https://lobehub.com/skills/affaan-m-ecc-frontend-slides) 🎞️ 🧩 — Agent skill for building interactive, animation-rich HTML slide decks.
+- [**GSAP Core (LobeHub)**](https://lobehub.com/skills/greensock-gsap-skills-gsap-core) 🎞️ 🧩 — Official GSAP agent skill for tweens, eases, and core animation fundamentals.
+- [**GSAP Framework (LobeHub)**](https://lobehub.com/skills/greensock-gsap-skills-gsap-framework) 🎞️ 🧩 — Official GSAP agent skill for integrating GSAP cleanly across frontend frameworks.
+- [**GSAP Performance (LobeHub)**](https://lobehub.com/skills/greensock-gsap-skills-gsap-performance) 🎞️ 🧩 — Official GSAP agent skill for 60fps GPU-accelerated animations and avoiding layout thrash.
+- [**GSAP Plugins (LobeHub)**](https://lobehub.com/skills/greensock-gsap-skills-gsap-plugins) 🎞️ 🧩 — Official GSAP agent skill covering Flip, MorphSVG, SplitText, and motion plugins.
+- [**GSAP React (LobeHub)**](https://lobehub.com/skills/greensock-gsap-skills-gsap-react) ⚛️ 🎞️ 🧩 — Official GSAP agent skill for safe React integration using useGSAP.
+- [**GSAP ScrollTrigger (LobeHub)**](https://lobehub.com/skills/greensock-gsap-skills-gsap-scrolltrigger) 🎞️ 🧩 — Official GSAP agent skill for scroll-linked pinning, scrubbing, and triggers.
+- [**GSAP Timeline (LobeHub)**](https://lobehub.com/skills/greensock-gsap-skills-gsap-timeline) 🎞️ 🧩 — Official GSAP agent skill for sequencing and orchestrating complex timelines.
+- [**GSAP Utils (LobeHub)**](https://lobehub.com/skills/greensock-gsap-skills-gsap-utils) 🎞️ 🧩 — Official GSAP agent skill for utility helpers (clamp, mapRange, selector, wrap).
 - [**Hairline Skills**](https://hairline.lucasmarkes.com/skills) ⚛️ 🤖 🧩 — Agent skills for generating interactive isometric pointer-reactive SVG figures.
+- [**ImageGen Frontend Web (Taste Skill)**](https://lobehub.com/skills/leonxlnx-taste-skill-imagegen-frontend-web) 🤖 🧩 — Art-directed frontend image generation and visual integration skill for coding agents.
 - [**kubai087/kubai-icons**](https://github.com/kubai087/kubai-icons) 🎞️ 🧩 📦 — A Claude skill that draws dynamic icons in one consistent style, with hover motion or as static SVG.
 - [**leonxlnx/taste-skill**](https://github.com/leonxlnx/taste-skill) 🤖 🧩 📦 — Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages.
 - [**motiondivision/ai-kit**](https://github.com/motiondivision/ai-kit) 🎞️ 🧩 📦 — A Cursor plugin for Motion.
+- [**Next.js Turbopack (Everything Claude Code)**](https://lobehub.com/skills/affaan-m-everything-claude-code-nextjs-turbopack) ⚛️ 🧩 — Agent skill for Next.js App Router and Turbopack build and dev optimization.
 - [**nextlevelbuilder/ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) 🤖 🧩 📦 — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 - [**nexu-io/html-anything**](https://github.com/nexu-io/html-anything) 🎞️ 🤖 🧩 📦 — The agentic HTML editor — your local AI agent writes the HTML, you ship it. 🚀 75 Skills × 9 Surfaces (magazine · deck · poster · XHS / tweet · prototype · data report · Hyperframes) 🛡️ Sandboxed preview · 📤 1-click to WeChat / X / Zhihu / HTML / PNG 🔑 Zero API key — Claude Code / Cursor / Codex / Gemini / Copilot / OpenCode / Qwen / Aider.
 - [**pbakaus/impeccable**](https://github.com/pbakaus/impeccable) 🤖 🧩 📦 — The design language that makes your AI harness better at design.
 - [**pick-ui-library (emilkowalski/skills)**](https://www.skills.sh/emilkowalski/skills/pick-ui-library) 🤖 🧩 — Installable agent skill `pick-ui-library` from `emilkowalski/skills` on skills.sh.
 - [**plannotator/effective-html**](https://github.com/plannotator/effective-html) 🤖 🧩 📦 — Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams.
+- [**React State Management (wshobson)**](https://lobehub.com/skills/wshobson-agents-react-state-management) ⚛️ 🧩 — Agent skill covering idiomatic React state patterns, stores, and server-state architecture.
+- [**Responsive Design (wshobson)**](https://lobehub.com/skills/wshobson-agents-responsive-design) 🎨 🧩 — Agent skill for mobile-first responsive layouts, fluid typography, and container queries.
+- [**Scroll Experience (Antigravity)**](https://lobehub.com/skills/sickn33-antigravity-awesome-skills-scroll-experience) 🎞️ 🧩 — Antigravity skill for high-craft scroll-triggered web interactions and motion.
+- [**Scroll Experience (davila7)**](https://lobehub.com/skills/davila7-claude-code-templates-scroll-experience) 🎞️ 🧩 — Agent skill for smooth scroll choreography, parallax, and scroll-driven animations.
 - [**Spline 3D Integration (LobeHub)**](https://lobehub.com/skills/techwavedev-agi-agent-kit-spline-3d-integration) 🤖 🧊 🧩 — Agent skill for integrating interactive Spline 3D scenes into web apps.
+- [**Tailwind Patterns (Resume Matcher)**](https://lobehub.com/skills/srbhr-resume-matcher-tailwind-patterns) 🎨 🧩 — Agent skill documenting clean, reusable Tailwind CSS layout and styling patterns.
 - [**tt-a1i/archify**](https://github.com/tt-a1i/archify) 🤖 🧩 📦 — Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more.
 - [**UI Skills**](https://www.ui-skills.com/) 🧩 — Opinionated design-engineering skills that improve AI-generated interfaces.
 - [**voltagent/awesome-design-md**](https://github.com/voltagent/awesome-design-md) 🤖 🧩 📦 — A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.

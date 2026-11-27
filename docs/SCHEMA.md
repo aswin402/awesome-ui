@@ -54,8 +54,8 @@ This document specifies the structure and validation rules enforced on [`data/re
 | `icons-svgs` | 💠 | Icons & SVG Libraries | 14 |
 | `colors-gradients-fonts` | 🌈 | Colors, Gradients & Fonts | 13 |
 | `design-inspiration` | 👀 | Design Inspiration & Galleries | 16 |
-| `design-tools-diagrams` | 🛠️ | Design Tools, Kits & Diagrams | 22 |
-| `ui-design-skills` | 🧩 | UI & Design Agent Skills | 20 |
+| `design-tools-diagrams` | 🛠️ | Design Tools, Kits & Diagrams | 23 |
+| `ui-design-skills` | 🧩 | UI & Design Agent Skills | 42 |
 
 ## Allowed Tags (`legend`)
 
