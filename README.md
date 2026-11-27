@@ -9,21 +9,28 @@
 [![Issues][issues-shield]][issues-url]
 [![CC0-1.0 License][license-shield]][license-url]
 
-<!-- PROJECT HERO -->
+<!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <h1 align="center">Awesome UI</h1>
+  <a href="https://github.com/aswin402/awesome-ui">
+    <img src="images/logo.svg" alt="Logo" width="88" height="88">
+  </a>
+
+  <h3 align="center">Awesome UI</h3>
+
   <p align="center">
     A curated, opinionated collection of modern React, Tailwind, shadcn/ui, AI-native UI, animation, 3D, Flutter, and design-engineering resources.
     <br />
     <strong>263 curated resources across 11 categories</strong>
     <br />
+    <a href="https://github.com/aswin402/awesome-ui/blob/main/docs/ARCHITECTURE.md"><strong>Explore the docs »</strong></a>
     <br />
-    <a href="#resources"><strong>Browse Resources »</strong></a>
+    <br />
+    <a href="#resources">Browse Resources</a>
     &middot;
-    <a href="https://github.com/aswin402/awesome-ui/blob/main/CONTRIBUTING.md">Submit a Resource</a>
+    <a href="https://github.com/aswin402/awesome-ui/issues/new?labels=enhancement&template=submit-resource.md">Submit Resource</a>
     &middot;
-    <a href="https://github.com/aswin402/awesome-ui/issues/new">Report Dead Link</a>
+    <a href="https://github.com/aswin402/awesome-ui/issues/new?labels=bug&template=dead-link.md">Report Dead Link</a>
   </p>
 </div>
 
@@ -31,7 +38,14 @@
 <details>
   <summary>Table of Contents</summary>
   <ol>
-    <li><a href="#about-the-project">About The Project</a></li>
+    <li>
+      <a href="#about-the-project">About The Project</a>
+      <ul>
+        <li><a href="#why-this-collection">Why This Collection</a></li>
+        <li><a href="#related-collections">Related Collections</a></li>
+        <li><a href="#built-with">Built With</a></li>
+      </ul>
+    </li>
     <li><a href="#legend">Legend</a></li>
     <li>
       <a href="#resources">Resources</a>
@@ -49,7 +63,15 @@
         <li><a href="#ui-design-skills">🧩 UI & Design Agent Skills (20)</a></li>
       </ul>
     </li>
-    <li><a href="#getting-started">Getting Started</a></li>
+    <li>
+      <a href="#getting-started">Getting Started</a>
+      <ul>
+        <li><a href="#prerequisites">Prerequisites</a></li>
+        <li><a href="#installation">Installation</a></li>
+      </ul>
+    </li>
+    <li><a href="#usage">Usage</a></li>
+    <li><a href="#architecture">Architecture</a></li>
     <li><a href="#roadmap">Roadmap</a></li>
     <li><a href="#contributing">Contributing</a></li>
     <li><a href="#license">License</a></li>
@@ -65,6 +87,12 @@
 
 Every entry is stored in [`data/resources.json`](data/resources.json) and compiled into this `README.md` using a zero-dependency generator script, keeping categories alphabetical, links clean, and metadata ready for search portals or MCP integrations.
 
+### Why This Collection
+
+- **Data-first & machine-readable:** Every resource is stored in [`data/resources.json`](data/resources.json) — ready for scripts, web directories, or MCP servers.
+- **Clean, deduplicated links:** Zero tracking query parameters (`utm_*`, `ref=`), zero duplicate URLs, and consistent inline stack badges.
+- **CI-verified maintenance:** Automated schema/README sync validation on every PR plus scheduled weekly link checks via `lychee`.
+
 ### Related Collections
 
 - [**awesome-agent-stack**](https://github.com/aswin402/awesome-agent-stack) — AI coding agents, MCP servers, skills, memory, code graphs, and local LLM infra.
@@ -72,28 +100,29 @@ Every entry is stored in [`data/resources.json`](data/resources.json) and compil
 
 ### Built With
 
-* [![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)](https://www.json.org/)
-* [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-* [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)](https://github.com/features/actions)
+* [![JSON][json-shield]][json-url]
+* [![Python][python-shield]][python-url]
+* [![GitHub Actions][gha-shield]][gha-url]
+* [![Markdown][md-shield]][md-url]
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- LEGEND -->
 ## Legend
 
-Inline badges indicate stack, scope, and format at a glance:
+Inline badges communicate stack, capabilities, and scope at a glance:
 
-| Badge | Meaning |
-| :---: | :--- |
-| ⚛️ | React / Next.js |
-| ✨ | shadcn/ui ecosystem |
-| 🎨 | Tailwind / CSS |
-| 🎞️ | Animations & micro-interactions |
-| 🤖 | AI-native / Agent UI |
-| 🧊 | 3D / WebGL / Shaders |
-| 📱 | Flutter / Dart |
-| 🧩 | AI coding agent skill |
-| 📦 | Open source repository |
+| Badge | Tag Key | Meaning |
+| :---: | :--- | :--- |
+| ⚛️ | `react` | React / Next.js |
+| ✨ | `shadcn` | shadcn/ui ecosystem |
+| 🎨 | `tailwind` | Tailwind / CSS |
+| 🎞️ | `animated` | Animations & micro-interactions |
+| 🤖 | `ai` | AI-native / Agent UI |
+| 🧊 | `3d` | 3D / WebGL / Shaders |
+| 📱 | `flutter` | Flutter / Dart |
+| 🧩 | `skill` | AI coding agent skill |
+| 📦 | `oss` | Open source repository |
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -454,60 +483,118 @@ _Installable agent skills and design guides that elevate AI-generated UI quality
 <!-- GETTING STARTED -->
 ## Getting Started
 
-`README.md` is generated directly from [`data/resources.json`](data/resources.json). To add or update entries locally:
+Follow these steps to work with the collection locally, validate edits, or build downstream tools from `data/resources.json`.
 
 ### Prerequisites
 
-- Python 3.9+ (standard library only, no external dependencies)
+- **Python 3.9+** (standard library only — zero third-party packages required)
+- **Git** (optional: `jq` for ad-hoc CLI filtering)
 
-### Usage
+### Installation
 
 1. Clone the repository:
    ```sh
    git clone https://github.com/aswin402/awesome-ui.git
    cd awesome-ui
    ```
-2. Add or edit entries in `data/resources.json`.
-3. Validate and regenerate `README.md`:
-   ```sh
-   python3 scripts/generate_readme.py
-   ```
-4. Verify everything is in sync before opening a PR:
+2. Verify the dataset and generated documentation:
    ```sh
    python3 scripts/generate_readme.py --check
    ```
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
+<!-- USAGE EXAMPLES -->
+## Usage
+
+### Regenerating Documentation
+
+After adding or updating entries in `data/resources.json`, run:
+
+```sh
+python3 scripts/generate_readme.py
+```
+
+This validates every URL, category, and tag, sorts entries alphabetically, and updates `README.md`, `docs/SCHEMA.md`, and `docs/ARCHITECTURE.md`.
+
+### Querying `data/resources.json`
+
+```sh
+# Filter entries in the 'shadcn-react' category with jq
+jq '.items[] | select(.category == "shadcn-react") | {name, url}' data/resources.json
+
+# Find all entries tagged 'react'
+jq '.items[] | select(.tags | index("react")) | .name' data/resources.json
+```
+
+_For the complete schema specification and programmatic integration examples, see [docs/SCHEMA.md](docs/SCHEMA.md) and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)._
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<!-- ARCHITECTURE -->
+## Architecture
+
+```text
+awesome-ui/
+├── data/resources.json            # Single source of truth (metadata, legend, categories, items)
+├── scripts/generate_readme.py     # Zero-dependency validator + README/docs generator
+├── docs/
+│   ├── ARCHITECTURE.md            # System design, CI pipeline, programmatic consumption & troubleshooting
+│   └── SCHEMA.md                  # Full JSON schema, category IDs, tag reference & validation rules
+├── images/logo.svg                # Repository hero emblem
+├── .github/
+│   ├── ISSUE_TEMPLATE/            # Submit Resource & Dead Link issue templates
+│   ├── PULL_REQUEST_TEMPLATE.md   # Contributor PR checklist
+│   └── workflows/                 # PR validation (validate.yml) & weekly link checks (links.yml)
+├── CONTRIBUTING.md                # Contribution guidelines
+├── LICENSE                        # CC0 1.0 Universal
+└── README.md                      # Auto-generated curated directory
+```
+
+```text
+data/resources.json ──▶ scripts/generate_readme.py ──▶ README.md + docs/*.md ──▶ GitHub Actions CI
+```
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
 <!-- ROADMAP -->
 ## Roadmap
 
-- [x] Structured JSON source of truth (`data/resources.json`) with automated `README.md` generator
-- [x] Automated schema validation & weekly dead-link checker via GitHub Actions
-- [ ] Searchable web directory powered directly by `data/resources.json`
-- [ ] MCP server interface for querying curated resources from coding agents
+- [x] Structured JSON dataset (`data/resources.json`) with automated generator
+- [x] Automated PR schema/sync validation & weekly `lychee` dead-link checking
+- [x] Complete `docs/SCHEMA.md` and `docs/ARCHITECTURE.md` documentation
+- [ ] Searchable static web directory powered directly by `data/resources.json`
+- [ ] Lightweight MCP server exposing curated search to AI coding agents
 
-See the [open issues](https://github.com/aswin402/awesome-ui/issues) for proposed additions and link reports.
+See the [open issues](https://github.com/aswin402/awesome-ui/issues) for proposed additions and dead-link reports.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- CONTRIBUTING -->
 ## Contributing
 
-Contributions make awesome lists stay fresh and genuinely useful! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a PR.
+Contributions are what keep curated collections fresh and valuable. Any high-signal additions or dead-link fixes are **greatly appreciated** — please read [CONTRIBUTING.md](CONTRIBUTING.md) first.
 
-1. Fork the repository
-2. Create your branch (`git checkout -b add/resource-name`)
-3. Add your resource to `data/resources.json` and run `python3 scripts/generate_readme.py`
-4. Commit your changes (`git commit -m 'Add resource-name'`)
-5. Push to the branch (`git push origin add/resource-name`) and open a Pull Request
+1. Fork the Project
+2. Create your Feature Branch (`git checkout -b add/resource-name`)
+3. Add your entry to `data/resources.json` and run `python3 scripts/generate_readme.py`
+4. Verify everything passes (`python3 scripts/generate_readme.py --check`)
+5. Commit your Changes (`git commit -m 'Add resource-name'`)
+6. Push to the Branch (`git push origin add/resource-name`)
+7. Open a Pull Request
+
+### Top contributors:
+
+<a href="https://github.com/aswin402/awesome-ui/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=aswin402/awesome-ui" alt="contrib.rocks image" />
+</a>
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- LICENSE -->
 ## License
 
-Distributed under the CC0 1.0 Universal license. See [`LICENSE`](LICENSE) for more information.
+Distributed under the **CC0 1.0 Universal** license. See [`LICENSE`](LICENSE) for more information.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -523,13 +610,15 @@ Project Link: [https://github.com/aswin402/awesome-ui](https://github.com/aswin4
 <!-- ACKNOWLEDGMENTS -->
 ## Acknowledgments
 
-* Inspired by the curation format of [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
-* README layout adapted from [othneildrew/Best-README-Template](https://github.com/othneildrew/Best-README-Template)
-* All open-source authors and maintainers building the tools listed above
+* Inspired by the visual legend & curation format of [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
+* README layout powered by [othneildrew/Best-README-Template](https://github.com/othneildrew/Best-README-Template)
+* Link health checking powered by [lycheeverse/lychee](https://github.com/lycheeverse/lychee)
+* Badges provided by [Shields.io](https://shields.io) and [Awesome](https://awesome.re)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- MARKDOWN LINKS & IMAGES -->
+<!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
 [awesome-shield]: https://awesome.re/badge-flat2.svg
 [awesome-url]: https://awesome.re
 [contributors-shield]: https://img.shields.io/github/contributors/aswin402/awesome-ui.svg?style=for-the-badge
@@ -542,3 +631,11 @@ Project Link: [https://github.com/aswin402/awesome-ui](https://github.com/aswin4
 [issues-url]: https://github.com/aswin402/awesome-ui/issues
 [license-shield]: https://img.shields.io/github/license/aswin402/awesome-ui.svg?style=for-the-badge
 [license-url]: https://github.com/aswin402/awesome-ui/blob/main/LICENSE
+[json-shield]: https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white
+[json-url]: https://www.json.org/
+[python-shield]: https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
+[python-url]: https://www.python.org/
+[gha-shield]: https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white
+[gha-url]: https://github.com/features/actions
+[md-shield]: https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white
+[md-url]: https://www.markdownguide.org/

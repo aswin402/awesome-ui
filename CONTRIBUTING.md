@@ -21,11 +21,11 @@ Thanks for helping keep **Awesome UI** high-signal and up to date!
      "tags": ["react", "shadcn", "tailwind"]
    }
    ```
-2. Regenerate `README.md` (this automatically validates the schema and sorts entries alphabetically):
+2. Regenerate `README.md` and `docs/` (validates schema against [`docs/SCHEMA.md`](docs/SCHEMA.md) and sorts entries alphabetically):
    ```sh
    python3 scripts/generate_readme.py
    ```
-3. Verify CI parity:
+3. Verify CI parity across `README.md` and `docs/*.md`:
    ```sh
    python3 scripts/generate_readme.py --check
    ```
