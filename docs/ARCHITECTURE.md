@@ -1,6 +1,6 @@
 # Awesome UI — Architecture & Operations
 
-This guide explains how **Awesome UI** (`286` curated resources across `19` categories) is structured, generated, validated in CI, and consumed programmatically.
+This guide explains how **Awesome UI** (`287` curated resources across `19` categories) is structured, generated, validated in CI, and consumed programmatically.
 
 ## Design Principles
 

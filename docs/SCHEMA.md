@@ -49,7 +49,7 @@ This document specifies the structure and validation rules enforced on [`data/re
 | `react-tailwind-ui` | ⚛️ | React, Tailwind & Component Libraries | 40 |
 | `specialized-ui` | 🎛️ | Charts, Audio & Gamification UI | 4 |
 | `ai-agent-ui-kits` | 🤖 | AI Chat & Agent UI Kits | 16 |
-| `ai-design-prompts` | 🪄 | AI Design Workspaces & Prompts | 8 |
+| `ai-design-prompts` | 🪄 | AI Design Workspaces & Prompts | 9 |
 | `animation-engines` | ⚡ | Animation Engines & Motion Libraries | 14 |
 | `animated-react-components` | 🎞️ | Animated React & Micro-Interaction Kits | 23 |
 | `cursors-scroll-css` | 🖱️ | Cursors, Loaders, Toggles & CSS Effects | 22 |
