@@ -2945,6 +2945,15 @@
         "skill",
         "ai"
       ]
+    },
+    {
+      "name": "Kite (kite.new)",
+      "url": "https://kite.new/",
+      "description": "Collaborative design canvas where AI coding agents draw editable layers through a hosted MCP server.",
+      "category": "ai-design-prompts",
+      "tags": [
+        "ai"
+      ]
     }
   ]
 }

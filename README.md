@@ -21,7 +21,7 @@
   <p align="center">
     A curated, opinionated collection of modern React, Tailwind, shadcn/ui, AI-native UI, animation, 3D, Flutter, and design-engineering resources.
     <br />
-    <strong>286 curated resources across 19 categories</strong>
+    <strong>287 curated resources across 19 categories</strong>
     <br />
     <a href="https://github.com/aswin402/awesome-ui/blob/main/docs/ARCHITECTURE.md"><strong>Explore the docs »</strong></a>
     <br />
@@ -54,7 +54,7 @@
         <li><a href="#react-tailwind-ui">⚛️ React, Tailwind & Component Libraries (40)</a></li>
         <li><a href="#specialized-ui">🎛️ Charts, Audio & Gamification UI (4)</a></li>
         <li><a href="#ai-agent-ui-kits">🤖 AI Chat & Agent UI Kits (16)</a></li>
-        <li><a href="#ai-design-prompts">🪄 AI Design Workspaces & Prompts (8)</a></li>
+        <li><a href="#ai-design-prompts">🪄 AI Design Workspaces & Prompts (9)</a></li>
         <li><a href="#animation-engines">⚡ Animation Engines & Motion Libraries (14)</a></li>
         <li><a href="#animated-react-components">🎞️ Animated React & Micro-Interaction Kits (23)</a></li>
         <li><a href="#cursors-scroll-css">🖱️ Cursors, Loaders, Toggles & CSS Effects (22)</a></li>
@@ -257,6 +257,7 @@ _Generative UI frameworks, chat primitives, chain-of-thought displays, and MCP A
 _AI-first collaborative design workspaces, spec generators, and curated UI prompt libraries._
 
 - [**Design Prompts**](https://www.designprompts.dev/) 🤖 — AI-powered design style explorer with curated visual aesthetic prompts.
+- [**Kite (kite.new)**](https://kite.new/) 🤖 — Collaborative design canvas where AI coding agents draw editable layers through a hosted MCP server.
 - [**Lucian UX/UI Prompt**](https://lucianlabs.dev/en/uxui-prompt/) 🤖 — Structured UX/UI design prompt framework for AI coding tools.
 - [**marked.dev**](https://marked.dev/) 🤖 — Curated design taste profiles and visual references for coding agents.
 - [**Morphen**](https://www.morphen.ai/dashboard) 🤖 — Turn UI designs and visual references into AI-ready implementation specs.
